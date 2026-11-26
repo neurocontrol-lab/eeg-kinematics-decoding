@@ -1,0 +1,8747 @@
+{
+  "rows": [
+    {
+      "participant": "P1",
+      "model": "shrinkage_lda",
+      "stage": "Preparation",
+      "current": [
+        0.2786561781451811,
+        null,
+        null
+      ],
+      "previous": [
+        0.2744475941102527,
+        null,
+        null
+      ],
+      "remaining": [
+        0.4468962277445662,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "shrinkage_lda",
+      "stage": "Preparation",
+      "current": [
+        0.2523829593729064,
+        null,
+        null
+      ],
+      "previous": [
+        0.4295699256267625,
+        null,
+        null
+      ],
+      "remaining": [
+        0.31804711500033106,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "shrinkage_lda",
+      "stage": "Preparation",
+      "current": [
+        0.3992943910132302,
+        null,
+        null
+      ],
+      "previous": [
+        0.35073266535305586,
+        null,
+        null
+      ],
+      "remaining": [
+        0.249972943633714,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "shrinkage_lda",
+      "stage": "Preparation",
+      "current": [
+        0.40244555081178685,
+        null,
+        null
+      ],
+      "previous": [
+        0.5013064782243382,
+        null,
+        null
+      ],
+      "remaining": [
+        0.096247970963875,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "shrinkage_lda",
+      "stage": "Preparation",
+      "current": [
+        0.34191826669903497,
+        null,
+        null
+      ],
+      "previous": [
+        0.33419799399882816,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3238837393021369,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "shrinkage_lda",
+      "stage": "Preparation",
+      "current": [
+        0.14522821024279375,
+        null,
+        null
+      ],
+      "previous": [
+        0.5884845024810202,
+        null,
+        null
+      ],
+      "remaining": [
+        0.266287287276186,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "shrinkage_lda",
+      "stage": "Preparation",
+      "current": [
+        0.38786278584329575,
+        null,
+        null
+      ],
+      "previous": [
+        0.35287428278840455,
+        null,
+        null
+      ],
+      "remaining": [
+        0.25926293136829975,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "shrinkage_lda",
+      "stage": "Preparation",
+      "current": [
+        0.32312625620728835,
+        null,
+        null
+      ],
+      "previous": [
+        0.37833117906877,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2985425647239417,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "shrinkage_lda",
+      "stage": "Preparation",
+      "current": [
+        0.29402438854659413,
+        null,
+        null
+      ],
+      "previous": [
+        0.3969042749730998,
+        null,
+        null
+      ],
+      "remaining": [
+        0.30907133648030605,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "shrinkage_lda",
+      "stage": "Preparation",
+      "current": [
+        0.4034554784815372,
+        null,
+        null
+      ],
+      "previous": [
+        0.32034065563368347,
+        null,
+        null
+      ],
+      "remaining": [
+        0.27620386588477935,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "shrinkage_lda",
+      "stage": "Preparation",
+      "current": [
+        0.253509313101498,
+        null,
+        null
+      ],
+      "previous": [
+        0.4341301502291599,
+        null,
+        null
+      ],
+      "remaining": [
+        0.31236053666934216,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "shrinkage_lda",
+      "stage": "Preparation",
+      "current": [
+        0.4384635251285031,
+        null,
+        null
+      ],
+      "previous": [
+        0.19835363124087602,
+        null,
+        null
+      ],
+      "remaining": [
+        0.363182843630621,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "shrinkage_lda",
+      "stage": "Preparation",
+      "trials": 275,
+      "current": [
+        0.3266972752994708,
+        0.2792765387761794,
+        0.37179645084188134
+      ],
+      "previous": [
+        0.37997277781068756,
+        0.3243894508939696,
+        0.435585709237174
+      ],
+      "remaining": [
+        0.2933299468898416,
+        0.2451908642525392,
+        0.33622599209582077
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "shrinkage_lda",
+      "stage": "Reach",
+      "current": [
+        0.41362717760253614,
+        null,
+        null
+      ],
+      "previous": [
+        0.25431545623155893,
+        null,
+        null
+      ],
+      "remaining": [
+        0.332057366165905,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "shrinkage_lda",
+      "stage": "Reach",
+      "current": [
+        0.355063435564782,
+        null,
+        null
+      ],
+      "previous": [
+        0.290277296790054,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3546592676451641,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "shrinkage_lda",
+      "stage": "Reach",
+      "current": [
+        0.3762663088161499,
+        null,
+        null
+      ],
+      "previous": [
+        0.14719992127259893,
+        null,
+        null
+      ],
+      "remaining": [
+        0.47653376991125124,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "shrinkage_lda",
+      "stage": "Reach",
+      "current": [
+        0.3945152148276745,
+        null,
+        null
+      ],
+      "previous": [
+        0.39107226232111003,
+        null,
+        null
+      ],
+      "remaining": [
+        0.21441252285121556,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "shrinkage_lda",
+      "stage": "Reach",
+      "current": [
+        0.40327930827849356,
+        null,
+        null
+      ],
+      "previous": [
+        0.2768733310333581,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3198473606881483,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "shrinkage_lda",
+      "stage": "Reach",
+      "current": [
+        0.31137338924817104,
+        null,
+        null
+      ],
+      "previous": [
+        0.344267751426462,
+        null,
+        null
+      ],
+      "remaining": [
+        0.344358859325367,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "shrinkage_lda",
+      "stage": "Reach",
+      "current": [
+        0.29604704004263616,
+        null,
+        null
+      ],
+      "previous": [
+        0.40499516612675385,
+        null,
+        null
+      ],
+      "remaining": [
+        0.29895779383061,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "shrinkage_lda",
+      "stage": "Reach",
+      "current": [
+        0.33941362972665146,
+        null,
+        null
+      ],
+      "previous": [
+        0.398117567771971,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2624688025013775,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "shrinkage_lda",
+      "stage": "Reach",
+      "current": [
+        0.41879175755884296,
+        null,
+        null
+      ],
+      "previous": [
+        0.1979458917383197,
+        null,
+        null
+      ],
+      "remaining": [
+        0.38326235070283726,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "shrinkage_lda",
+      "stage": "Reach",
+      "current": [
+        0.40751425849780126,
+        null,
+        null
+      ],
+      "previous": [
+        0.45424936407496846,
+        null,
+        null
+      ],
+      "remaining": [
+        0.1382363774272303,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "shrinkage_lda",
+      "stage": "Reach",
+      "current": [
+        0.1658501714846699,
+        null,
+        null
+      ],
+      "previous": [
+        0.36877742978301814,
+        null,
+        null
+      ],
+      "remaining": [
+        0.46537239873231195,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "shrinkage_lda",
+      "stage": "Reach",
+      "current": [
+        0.41730165486184895,
+        null,
+        null
+      ],
+      "previous": [
+        0.31198681627228714,
+        null,
+        null
+      ],
+      "remaining": [
+        0.27071152886586386,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "shrinkage_lda",
+      "stage": "Reach",
+      "trials": 275,
+      "current": [
+        0.35825361220918817,
+        0.3151759038174521,
+        0.393575014277435
+      ],
+      "previous": [
+        0.32000652123687173,
+        0.26906525180508445,
+        0.3673275869077794
+      ],
+      "remaining": [
+        0.32173986655394016,
+        0.2689505365079602,
+        0.3727151354420665
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "shrinkage_lda",
+      "stage": "Loading",
+      "current": [
+        0.7388767882873939,
+        null,
+        null
+      ],
+      "previous": [
+        0.13266026115153357,
+        null,
+        null
+      ],
+      "remaining": [
+        0.12846295056107257,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "shrinkage_lda",
+      "stage": "Loading",
+      "current": [
+        0.7041771658813096,
+        null,
+        null
+      ],
+      "previous": [
+        0.17405831470885866,
+        null,
+        null
+      ],
+      "remaining": [
+        0.12176451940983174,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "shrinkage_lda",
+      "stage": "Loading",
+      "current": [
+        0.5334719459291583,
+        null,
+        null
+      ],
+      "previous": [
+        0.2869777612237692,
+        null,
+        null
+      ],
+      "remaining": [
+        0.17955029284707255,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "shrinkage_lda",
+      "stage": "Loading",
+      "current": [
+        0.6385027276108083,
+        null,
+        null
+      ],
+      "previous": [
+        0.13956360331704856,
+        null,
+        null
+      ],
+      "remaining": [
+        0.22193366907214318,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "shrinkage_lda",
+      "stage": "Loading",
+      "current": [
+        0.5285845880751683,
+        null,
+        null
+      ],
+      "previous": [
+        0.23819429608642806,
+        null,
+        null
+      ],
+      "remaining": [
+        0.23322111583840363,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "shrinkage_lda",
+      "stage": "Loading",
+      "current": [
+        0.3257463895806478,
+        null,
+        null
+      ],
+      "previous": [
+        0.2690399812441247,
+        null,
+        null
+      ],
+      "remaining": [
+        0.4052136291752276,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "shrinkage_lda",
+      "stage": "Loading",
+      "current": [
+        0.5754075090224088,
+        null,
+        null
+      ],
+      "previous": [
+        0.23748015386499885,
+        null,
+        null
+      ],
+      "remaining": [
+        0.18711233711259237,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "shrinkage_lda",
+      "stage": "Loading",
+      "current": [
+        0.3941429885553631,
+        null,
+        null
+      ],
+      "previous": [
+        0.21936667528785536,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3864903361567815,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "shrinkage_lda",
+      "stage": "Loading",
+      "current": [
+        0.5039566923577594,
+        null,
+        null
+      ],
+      "previous": [
+        0.3239421017015025,
+        null,
+        null
+      ],
+      "remaining": [
+        0.172101205940738,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "shrinkage_lda",
+      "stage": "Loading",
+      "current": [
+        0.4485496465367378,
+        null,
+        null
+      ],
+      "previous": [
+        0.397137595303376,
+        null,
+        null
+      ],
+      "remaining": [
+        0.15431275815988624,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "shrinkage_lda",
+      "stage": "Loading",
+      "current": [
+        0.6104226999798396,
+        null,
+        null
+      ],
+      "previous": [
+        0.24179445509694364,
+        null,
+        null
+      ],
+      "remaining": [
+        0.1477828449232168,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "shrinkage_lda",
+      "stage": "Loading",
+      "current": [
+        0.5736776754417064,
+        null,
+        null
+      ],
+      "previous": [
+        0.14402694530005333,
+        null,
+        null
+      ],
+      "remaining": [
+        0.28229537925824016,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "shrinkage_lda",
+      "stage": "Loading",
+      "trials": 275,
+      "current": [
+        0.547959734771525,
+        0.48239764270554863,
+        0.6113366762679141
+      ],
+      "previous": [
+        0.2336868453572077,
+        0.19225687045305911,
+        0.2778785183567915
+      ],
+      "remaining": [
+        0.21835341987126725,
+        0.1716036244777484,
+        0.2715005625575243
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "shrinkage_lda",
+      "stage": "Lift/hold",
+      "current": [
+        0.3543090242995118,
+        null,
+        null
+      ],
+      "previous": [
+        0.33329999405010785,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3123909816503803,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "shrinkage_lda",
+      "stage": "Lift/hold",
+      "current": [
+        0.3634813692370477,
+        null,
+        null
+      ],
+      "previous": [
+        0.4131152417344657,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2234033890284867,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "shrinkage_lda",
+      "stage": "Lift/hold",
+      "current": [
+        0.3734576825296008,
+        null,
+        null
+      ],
+      "previous": [
+        0.24382696775801285,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3827153497123863,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "shrinkage_lda",
+      "stage": "Lift/hold",
+      "current": [
+        0.4956010625885668,
+        null,
+        null
+      ],
+      "previous": [
+        0.2381624725491018,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2662364648623314,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "shrinkage_lda",
+      "stage": "Lift/hold",
+      "current": [
+        0.5217384136243329,
+        null,
+        null
+      ],
+      "previous": [
+        0.24979900188223428,
+        null,
+        null
+      ],
+      "remaining": [
+        0.22846258449343268,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "shrinkage_lda",
+      "stage": "Lift/hold",
+      "current": [
+        0.41762112301749493,
+        null,
+        null
+      ],
+      "previous": [
+        0.27784201824928473,
+        null,
+        null
+      ],
+      "remaining": [
+        0.30453685873322034,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "shrinkage_lda",
+      "stage": "Lift/hold",
+      "current": [
+        0.540454296088223,
+        null,
+        null
+      ],
+      "previous": [
+        0.2814148807023141,
+        null,
+        null
+      ],
+      "remaining": [
+        0.1781308232094629,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "shrinkage_lda",
+      "stage": "Lift/hold",
+      "current": [
+        0.36997899344509216,
+        null,
+        null
+      ],
+      "previous": [
+        0.20200785985742042,
+        null,
+        null
+      ],
+      "remaining": [
+        0.4280131466974874,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "shrinkage_lda",
+      "stage": "Lift/hold",
+      "current": [
+        0.4771569422180617,
+        null,
+        null
+      ],
+      "previous": [
+        0.1515241162259375,
+        null,
+        null
+      ],
+      "remaining": [
+        0.37131894155600076,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "shrinkage_lda",
+      "stage": "Lift/hold",
+      "current": [
+        0.4713303279119884,
+        null,
+        null
+      ],
+      "previous": [
+        0.25420310136675767,
+        null,
+        null
+      ],
+      "remaining": [
+        0.27446657072125397,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "shrinkage_lda",
+      "stage": "Lift/hold",
+      "current": [
+        0.2958196155779784,
+        null,
+        null
+      ],
+      "previous": [
+        0.30477495057801157,
+        null,
+        null
+      ],
+      "remaining": [
+        0.39940543384401006,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "shrinkage_lda",
+      "stage": "Lift/hold",
+      "current": [
+        0.39718786371899656,
+        null,
+        null
+      ],
+      "previous": [
+        0.3346848969191594,
+        null,
+        null
+      ],
+      "remaining": [
+        0.26812723936184407,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "shrinkage_lda",
+      "stage": "Lift/hold",
+      "trials": 275,
+      "current": [
+        0.4231780595214079,
+        0.3821516594806215,
+        0.4657740238176718
+      ],
+      "previous": [
+        0.273721291822734,
+        0.2371314698453579,
+        0.310810420342902
+      ],
+      "remaining": [
+        0.30310064865585806,
+        0.26176776755153597,
+        0.3461578144247356
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "logistic",
+      "stage": "Preparation",
+      "current": [
+        0.30120633902559296,
+        null,
+        null
+      ],
+      "previous": [
+        0.28065021370291837,
+        null,
+        null
+      ],
+      "remaining": [
+        0.4181434472714886,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "logistic",
+      "stage": "Preparation",
+      "current": [
+        0.2543598214400172,
+        null,
+        null
+      ],
+      "previous": [
+        0.4163614165410898,
+        null,
+        null
+      ],
+      "remaining": [
+        0.32927876201889295,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "logistic",
+      "stage": "Preparation",
+      "current": [
+        0.409499870948346,
+        null,
+        null
+      ],
+      "previous": [
+        0.338850789758858,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2516493392927959,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "logistic",
+      "stage": "Preparation",
+      "current": [
+        0.39692019553540403,
+        null,
+        null
+      ],
+      "previous": [
+        0.42810790105869273,
+        null,
+        null
+      ],
+      "remaining": [
+        0.17497190340590327,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "logistic",
+      "stage": "Preparation",
+      "current": [
+        0.3489095874836756,
+        null,
+        null
+      ],
+      "previous": [
+        0.30090987867534363,
+        null,
+        null
+      ],
+      "remaining": [
+        0.35018053384098075,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "logistic",
+      "stage": "Preparation",
+      "current": [
+        0.29202439522946483,
+        null,
+        null
+      ],
+      "previous": [
+        0.39188750969259384,
+        null,
+        null
+      ],
+      "remaining": [
+        0.31608809507794133,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "logistic",
+      "stage": "Preparation",
+      "current": [
+        0.3374115552158925,
+        null,
+        null
+      ],
+      "previous": [
+        0.36474733026234235,
+        null,
+        null
+      ],
+      "remaining": [
+        0.297841114521765,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "logistic",
+      "stage": "Preparation",
+      "current": [
+        0.3201107356523555,
+        null,
+        null
+      ],
+      "previous": [
+        0.34440565610892215,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3354836082387223,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "logistic",
+      "stage": "Preparation",
+      "current": [
+        0.3197468194120663,
+        null,
+        null
+      ],
+      "previous": [
+        0.3576416560898483,
+        null,
+        null
+      ],
+      "remaining": [
+        0.32261152449808533,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "logistic",
+      "stage": "Preparation",
+      "current": [
+        0.35017498300041633,
+        null,
+        null
+      ],
+      "previous": [
+        0.3379158662772424,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3119091507223412,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "logistic",
+      "stage": "Preparation",
+      "current": [
+        0.2505611362956646,
+        null,
+        null
+      ],
+      "previous": [
+        0.42368934299918726,
+        null,
+        null
+      ],
+      "remaining": [
+        0.325749520705148,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "logistic",
+      "stage": "Preparation",
+      "current": [
+        0.37902513601946825,
+        null,
+        null
+      ],
+      "previous": [
+        0.3010545948542867,
+        null,
+        null
+      ],
+      "remaining": [
+        0.31992026912624505,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "logistic",
+      "stage": "Preparation",
+      "trials": 275,
+      "current": [
+        0.3299958812715303,
+        0.3026391275173127,
+        0.35774680448387514
+      ],
+      "previous": [
+        0.3571851796684438,
+        0.330114385768996,
+        0.38405551839833724
+      ],
+      "remaining": [
+        0.3128189390600258,
+        0.27836098683354676,
+        0.34250048414263706
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "logistic",
+      "stage": "Reach",
+      "current": [
+        0.34831890408685057,
+        null,
+        null
+      ],
+      "previous": [
+        0.3132021621604282,
+        null,
+        null
+      ],
+      "remaining": [
+        0.33847893375272137,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "logistic",
+      "stage": "Reach",
+      "current": [
+        0.35380043015065477,
+        null,
+        null
+      ],
+      "previous": [
+        0.2939553830828053,
+        null,
+        null
+      ],
+      "remaining": [
+        0.35224418676653996,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "logistic",
+      "stage": "Reach",
+      "current": [
+        0.3102420432454186,
+        null,
+        null
+      ],
+      "previous": [
+        0.3137152794582894,
+        null,
+        null
+      ],
+      "remaining": [
+        0.376042677296292,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "logistic",
+      "stage": "Reach",
+      "current": [
+        0.36863808832369194,
+        null,
+        null
+      ],
+      "previous": [
+        0.37058356326630554,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2607783484100025,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "logistic",
+      "stage": "Reach",
+      "current": [
+        0.43352407683221544,
+        null,
+        null
+      ],
+      "previous": [
+        0.286366271757546,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2801096514102385,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "logistic",
+      "stage": "Reach",
+      "current": [
+        0.27690745301277775,
+        null,
+        null
+      ],
+      "previous": [
+        0.37184238910834105,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3512501578788813,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "logistic",
+      "stage": "Reach",
+      "current": [
+        0.37545985576744584,
+        null,
+        null
+      ],
+      "previous": [
+        0.37212679066598975,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2524133535665644,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "logistic",
+      "stage": "Reach",
+      "current": [
+        0.3245834493977854,
+        null,
+        null
+      ],
+      "previous": [
+        0.4175269317183779,
+        null,
+        null
+      ],
+      "remaining": [
+        0.25788961888383666,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "logistic",
+      "stage": "Reach",
+      "current": [
+        0.408715082419666,
+        null,
+        null
+      ],
+      "previous": [
+        0.2512179251529774,
+        null,
+        null
+      ],
+      "remaining": [
+        0.34006699242735666,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "logistic",
+      "stage": "Reach",
+      "current": [
+        0.4046220286222235,
+        null,
+        null
+      ],
+      "previous": [
+        0.4105145399946755,
+        null,
+        null
+      ],
+      "remaining": [
+        0.18486343138310093,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "logistic",
+      "stage": "Reach",
+      "current": [
+        0.19594577639854316,
+        null,
+        null
+      ],
+      "previous": [
+        0.34663137537871647,
+        null,
+        null
+      ],
+      "remaining": [
+        0.45742284822274043,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "logistic",
+      "stage": "Reach",
+      "current": [
+        0.36553458676351863,
+        null,
+        null
+      ],
+      "previous": [
+        0.3146205853039134,
+        null,
+        null
+      ],
+      "remaining": [
+        0.31984482793256797,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "logistic",
+      "stage": "Reach",
+      "trials": 275,
+      "current": [
+        0.3471909812517327,
+        0.3108509549658739,
+        0.3795118494285201
+      ],
+      "previous": [
+        0.3385252664206972,
+        0.3107117535274911,
+        0.36603683742680515
+      ],
+      "remaining": [
+        0.31428375232757016,
+        0.2756630460696362,
+        0.35231643686362824
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "logistic",
+      "stage": "Loading",
+      "current": [
+        0.5344887188524114,
+        null,
+        null
+      ],
+      "previous": [
+        0.21586179677085748,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2496494843767311,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "logistic",
+      "stage": "Loading",
+      "current": [
+        0.479644504582376,
+        null,
+        null
+      ],
+      "previous": [
+        0.2735993337094529,
+        null,
+        null
+      ],
+      "remaining": [
+        0.24675616170817105,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "logistic",
+      "stage": "Loading",
+      "current": [
+        0.48580946163490063,
+        null,
+        null
+      ],
+      "previous": [
+        0.2262187231473954,
+        null,
+        null
+      ],
+      "remaining": [
+        0.287971815217704,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "logistic",
+      "stage": "Loading",
+      "current": [
+        0.5403033909020525,
+        null,
+        null
+      ],
+      "previous": [
+        0.20807173295135004,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2516248761465973,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "logistic",
+      "stage": "Loading",
+      "current": [
+        0.47351339275717974,
+        null,
+        null
+      ],
+      "previous": [
+        0.2349100735835691,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2915765336592511,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "logistic",
+      "stage": "Loading",
+      "current": [
+        0.36351924330896446,
+        null,
+        null
+      ],
+      "previous": [
+        0.3170103840531471,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3194703726378884,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "logistic",
+      "stage": "Loading",
+      "current": [
+        0.40349717172638905,
+        null,
+        null
+      ],
+      "previous": [
+        0.31964253553870325,
+        null,
+        null
+      ],
+      "remaining": [
+        0.27686029273490775,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "logistic",
+      "stage": "Loading",
+      "current": [
+        0.3956607165087224,
+        null,
+        null
+      ],
+      "previous": [
+        0.25507413172338206,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3492651517678956,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "logistic",
+      "stage": "Loading",
+      "current": [
+        0.4085614095402283,
+        null,
+        null
+      ],
+      "previous": [
+        0.31149990496562807,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2799386854941437,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "logistic",
+      "stage": "Loading",
+      "current": [
+        0.456425932005681,
+        null,
+        null
+      ],
+      "previous": [
+        0.3951687830126698,
+        null,
+        null
+      ],
+      "remaining": [
+        0.14840528498164915,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "logistic",
+      "stage": "Loading",
+      "current": [
+        0.4379577631792724,
+        null,
+        null
+      ],
+      "previous": [
+        0.27748476157618635,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2845574752445413,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "logistic",
+      "stage": "Loading",
+      "current": [
+        0.49246769816979236,
+        null,
+        null
+      ],
+      "previous": [
+        0.2061505499518506,
+        null,
+        null
+      ],
+      "remaining": [
+        0.301381751878357,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "logistic",
+      "stage": "Loading",
+      "trials": 275,
+      "current": [
+        0.45598745026399756,
+        0.42660742883166597,
+        0.48570686345184344
+      ],
+      "previous": [
+        0.2700577259153494,
+        0.24114826577355708,
+        0.3022084359206547
+      ],
+      "remaining": [
+        0.27395482382065317,
+        0.24578785134422623,
+        0.29800571478343846
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "logistic",
+      "stage": "Lift/hold",
+      "current": [
+        0.37865297360580574,
+        null,
+        null
+      ],
+      "previous": [
+        0.278383349123266,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3429636772709282,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "logistic",
+      "stage": "Lift/hold",
+      "current": [
+        0.335504856124425,
+        null,
+        null
+      ],
+      "previous": [
+        0.3728568408775727,
+        null,
+        null
+      ],
+      "remaining": [
+        0.29163830299800225,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "logistic",
+      "stage": "Lift/hold",
+      "current": [
+        0.3377817388086632,
+        null,
+        null
+      ],
+      "previous": [
+        0.33286126728572757,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3293569939056094,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "logistic",
+      "stage": "Lift/hold",
+      "current": [
+        0.45365483609369256,
+        null,
+        null
+      ],
+      "previous": [
+        0.24536633955692874,
+        null,
+        null
+      ],
+      "remaining": [
+        0.30097882434937867,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "logistic",
+      "stage": "Lift/hold",
+      "current": [
+        0.46254781966756126,
+        null,
+        null
+      ],
+      "previous": [
+        0.26528405246788994,
+        null,
+        null
+      ],
+      "remaining": [
+        0.27216812786454875,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "logistic",
+      "stage": "Lift/hold",
+      "current": [
+        0.3634618202406241,
+        null,
+        null
+      ],
+      "previous": [
+        0.3201412798246757,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3163968999347001,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "logistic",
+      "stage": "Lift/hold",
+      "current": [
+        0.44067389346762637,
+        null,
+        null
+      ],
+      "previous": [
+        0.31648973506524203,
+        null,
+        null
+      ],
+      "remaining": [
+        0.24283637146713158,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "logistic",
+      "stage": "Lift/hold",
+      "current": [
+        0.3940687598574757,
+        null,
+        null
+      ],
+      "previous": [
+        0.21845097407914862,
+        null,
+        null
+      ],
+      "remaining": [
+        0.38748026606337566,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "logistic",
+      "stage": "Lift/hold",
+      "current": [
+        0.400673296324471,
+        null,
+        null
+      ],
+      "previous": [
+        0.1839188136265749,
+        null,
+        null
+      ],
+      "remaining": [
+        0.4154078900489541,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "logistic",
+      "stage": "Lift/hold",
+      "current": [
+        0.4258435328397229,
+        null,
+        null
+      ],
+      "previous": [
+        0.2937672711068879,
+        null,
+        null
+      ],
+      "remaining": [
+        0.28038919605338924,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "logistic",
+      "stage": "Lift/hold",
+      "current": [
+        0.32446005943651857,
+        null,
+        null
+      ],
+      "previous": [
+        0.30697798756134875,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3685619530021327,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "logistic",
+      "stage": "Lift/hold",
+      "current": [
+        0.371461454745784,
+        null,
+        null
+      ],
+      "previous": [
+        0.30421072180439257,
+        null,
+        null
+      ],
+      "remaining": [
+        0.32432782344982347,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "logistic",
+      "stage": "Lift/hold",
+      "trials": 275,
+      "current": [
+        0.39073208676769755,
+        0.3659596026072238,
+        0.41678639763306385
+      ],
+      "previous": [
+        0.2865590526983046,
+        0.2568840619673312,
+        0.3135833599254808
+      ],
+      "remaining": [
+        0.32270886053399783,
+        0.29640797728780627,
+        0.3507201052263901
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "cnn_elu",
+      "stage": "Preparation",
+      "current": [
+        0.3320036319394906,
+        null,
+        null
+      ],
+      "previous": [
+        0.3301285298334228,
+        null,
+        null
+      ],
+      "remaining": [
+        0.33786782953474254,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "cnn_elu",
+      "stage": "Preparation",
+      "current": [
+        0.3373354598879814,
+        null,
+        null
+      ],
+      "previous": [
+        0.3492673101524512,
+        null,
+        null
+      ],
+      "remaining": [
+        0.31339724361896515,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "cnn_elu",
+      "stage": "Preparation",
+      "current": [
+        0.33095909158388775,
+        null,
+        null
+      ],
+      "previous": [
+        0.3435920675595601,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3254488445818424,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "cnn_elu",
+      "stage": "Preparation",
+      "current": [
+        0.3391161347842879,
+        null,
+        null
+      ],
+      "previous": [
+        0.3517357971933153,
+        null,
+        null
+      ],
+      "remaining": [
+        0.30914805788132876,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "cnn_elu",
+      "stage": "Preparation",
+      "current": [
+        0.3414304790397485,
+        null,
+        null
+      ],
+      "previous": [
+        0.3413536647955577,
+        null,
+        null
+      ],
+      "remaining": [
+        0.31721584871411324,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "cnn_elu",
+      "stage": "Preparation",
+      "current": [
+        0.3276457066337268,
+        null,
+        null
+      ],
+      "previous": [
+        0.3356255019704501,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3367287901540597,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "cnn_elu",
+      "stage": "Preparation",
+      "current": [
+        0.3311833470231957,
+        null,
+        null
+      ],
+      "previous": [
+        0.3313845429155562,
+        null,
+        null
+      ],
+      "remaining": [
+        0.337432115442223,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "cnn_elu",
+      "stage": "Preparation",
+      "current": [
+        0.3376283173759778,
+        null,
+        null
+      ],
+      "previous": [
+        0.32421602370838326,
+        null,
+        null
+      ],
+      "remaining": [
+        0.338155643393596,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "cnn_elu",
+      "stage": "Preparation",
+      "current": [
+        0.3282820503744814,
+        null,
+        null
+      ],
+      "previous": [
+        0.3348823694719208,
+        null,
+        null
+      ],
+      "remaining": [
+        0.33683559836612814,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "cnn_elu",
+      "stage": "Preparation",
+      "current": [
+        0.3578707815872299,
+        null,
+        null
+      ],
+      "previous": [
+        0.31751600963373977,
+        null,
+        null
+      ],
+      "remaining": [
+        0.32461321560872924,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "cnn_elu",
+      "stage": "Preparation",
+      "current": [
+        0.3234173481663068,
+        null,
+        null
+      ],
+      "previous": [
+        0.34281660492221516,
+        null,
+        null
+      ],
+      "remaining": [
+        0.33376605187853176,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "cnn_elu",
+      "stage": "Preparation",
+      "current": [
+        0.33781592051188153,
+        null,
+        null
+      ],
+      "previous": [
+        0.33371300622820854,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3284710782269637,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "cnn_elu",
+      "stage": "Preparation",
+      "trials": 275,
+      "current": [
+        0.335390689075683,
+        0.33103805577416945,
+        0.34059476093173513
+      ],
+      "previous": [
+        0.3363526190320651,
+        0.33086427817017666,
+        0.3417635573216507
+      ],
+      "remaining": [
+        0.32825669311676864,
+        0.3223730225314352,
+        0.3336342269640967
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "cnn_elu",
+      "stage": "Reach",
+      "current": [
+        0.3342302454014619,
+        null,
+        null
+      ],
+      "previous": [
+        0.3279547310537762,
+        null,
+        null
+      ],
+      "remaining": [
+        0.337815032651027,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "cnn_elu",
+      "stage": "Reach",
+      "current": [
+        0.3463170366982619,
+        null,
+        null
+      ],
+      "previous": [
+        0.33905389284094173,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3146290772904952,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "cnn_elu",
+      "stage": "Reach",
+      "current": [
+        0.3343953986962636,
+        null,
+        null
+      ],
+      "previous": [
+        0.3324333069225152,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3331713043153286,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "cnn_elu",
+      "stage": "Reach",
+      "current": [
+        0.34394428920414716,
+        null,
+        null
+      ],
+      "previous": [
+        0.3358226550949945,
+        null,
+        null
+      ],
+      "remaining": [
+        0.320233057356543,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "cnn_elu",
+      "stage": "Reach",
+      "current": [
+        0.3293778660396735,
+        null,
+        null
+      ],
+      "previous": [
+        0.3337209125359853,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3369012176990509,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "cnn_elu",
+      "stage": "Reach",
+      "current": [
+        0.3260764529307683,
+        null,
+        null
+      ],
+      "previous": [
+        0.3371477959056695,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3367757586141427,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "cnn_elu",
+      "stage": "Reach",
+      "current": [
+        0.33432846516370773,
+        null,
+        null
+      ],
+      "previous": [
+        0.35440737174616926,
+        null,
+        null
+      ],
+      "remaining": [
+        0.31126415688130593,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "cnn_elu",
+      "stage": "Reach",
+      "current": [
+        0.33252497886617977,
+        null,
+        null
+      ],
+      "previous": [
+        0.34501393387715024,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3224610698719819,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "cnn_elu",
+      "stage": "Reach",
+      "current": [
+        0.31872092415061265,
+        null,
+        null
+      ],
+      "previous": [
+        0.33261863556173116,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3486604537400934,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "cnn_elu",
+      "stage": "Reach",
+      "current": [
+        0.36048215813934803,
+        null,
+        null
+      ],
+      "previous": [
+        0.316278161894944,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3232396694107188,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "cnn_elu",
+      "stage": "Reach",
+      "current": [
+        0.3223669280608495,
+        null,
+        null
+      ],
+      "previous": [
+        0.3414911466340224,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3361419240633647,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "cnn_elu",
+      "stage": "Reach",
+      "current": [
+        0.3456011476616065,
+        null,
+        null
+      ],
+      "previous": [
+        0.32813359797000885,
+        null,
+        null
+      ],
+      "remaining": [
+        0.32626525809367496,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "cnn_elu",
+      "stage": "Reach",
+      "trials": 275,
+      "current": [
+        0.3356971575844067,
+        0.329620280174573,
+        0.342271575298488
+      ],
+      "previous": [
+        0.33533967850315904,
+        0.3302262388652674,
+        0.3406157787044153
+      ],
+      "remaining": [
+        0.32896316499897726,
+        0.322944356376495,
+        0.3350383917443213
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "cnn_elu",
+      "stage": "Loading",
+      "current": [
+        0.34186411648988724,
+        null,
+        null
+      ],
+      "previous": [
+        0.3307699470056428,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3273659286399682,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "cnn_elu",
+      "stage": "Loading",
+      "current": [
+        0.3514766755203406,
+        null,
+        null
+      ],
+      "previous": [
+        0.31771381323536235,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3308095149695873,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "cnn_elu",
+      "stage": "Loading",
+      "current": [
+        0.3339764289557934,
+        null,
+        null
+      ],
+      "previous": [
+        0.3364654978116353,
+        null,
+        null
+      ],
+      "remaining": [
+        0.329558086891969,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "cnn_elu",
+      "stage": "Loading",
+      "current": [
+        0.34271222870382995,
+        null,
+        null
+      ],
+      "previous": [
+        0.3310152155657609,
+        null,
+        null
+      ],
+      "remaining": [
+        0.326272571252452,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "cnn_elu",
+      "stage": "Loading",
+      "current": [
+        0.34324739252527553,
+        null,
+        null
+      ],
+      "previous": [
+        0.31801115597287816,
+        null,
+        null
+      ],
+      "remaining": [
+        0.33874145274360973,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "cnn_elu",
+      "stage": "Loading",
+      "current": [
+        0.333064300318559,
+        null,
+        null
+      ],
+      "previous": [
+        0.3317214871446292,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3352142224709193,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "cnn_elu",
+      "stage": "Loading",
+      "current": [
+        0.3691817774540848,
+        null,
+        null
+      ],
+      "previous": [
+        0.32593715749680996,
+        null,
+        null
+      ],
+      "remaining": [
+        0.30488107291360694,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "cnn_elu",
+      "stage": "Loading",
+      "current": [
+        0.3487076535820961,
+        null,
+        null
+      ],
+      "previous": [
+        0.3231646878023942,
+        null,
+        null
+      ],
+      "remaining": [
+        0.32812767289578915,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "cnn_elu",
+      "stage": "Loading",
+      "current": [
+        0.33040788148840267,
+        null,
+        null
+      ],
+      "previous": [
+        0.32648234793709385,
+        null,
+        null
+      ],
+      "remaining": [
+        0.34310976001951426,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "cnn_elu",
+      "stage": "Loading",
+      "current": [
+        0.343166063229243,
+        null,
+        null
+      ],
+      "previous": [
+        0.32810112544231945,
+        null,
+        null
+      ],
+      "remaining": [
+        0.32873280553354156,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "cnn_elu",
+      "stage": "Loading",
+      "current": [
+        0.32615757547318935,
+        null,
+        null
+      ],
+      "previous": [
+        0.33315842350323993,
+        null,
+        null
+      ],
+      "remaining": [
+        0.34068400288621586,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "cnn_elu",
+      "stage": "Loading",
+      "current": [
+        0.3386328462511301,
+        null,
+        null
+      ],
+      "previous": [
+        0.3248115461319685,
+        null,
+        null
+      ],
+      "remaining": [
+        0.33655560202896595,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "cnn_elu",
+      "stage": "Loading",
+      "trials": 275,
+      "current": [
+        0.341882911665986,
+        0.33613809477537876,
+        0.3484475852658593
+      ],
+      "previous": [
+        0.3272793670874779,
+        0.3241013389800813,
+        0.3303560092100977
+      ],
+      "remaining": [
+        0.33083772443717824,
+        0.32488659549444154,
+        0.3356701531641496
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "cnn_elu",
+      "stage": "Lift/hold",
+      "current": [
+        0.3370727139214675,
+        null,
+        null
+      ],
+      "previous": [
+        0.32632864680555135,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3365986372033755,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "cnn_elu",
+      "stage": "Lift/hold",
+      "current": [
+        0.33208558273812133,
+        null,
+        null
+      ],
+      "previous": [
+        0.3415967399875323,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3263176741699378,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "cnn_elu",
+      "stage": "Lift/hold",
+      "current": [
+        0.33401396746436757,
+        null,
+        null
+      ],
+      "previous": [
+        0.3402955022950967,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3256905215481917,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "cnn_elu",
+      "stage": "Lift/hold",
+      "current": [
+        0.3384472578763962,
+        null,
+        null
+      ],
+      "previous": [
+        0.32503583944506115,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3365169064038329,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "cnn_elu",
+      "stage": "Lift/hold",
+      "current": [
+        0.3457648605108261,
+        null,
+        null
+      ],
+      "previous": [
+        0.3218517278631528,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3323834066589673,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "cnn_elu",
+      "stage": "Lift/hold",
+      "current": [
+        0.349780169626077,
+        null,
+        null
+      ],
+      "previous": [
+        0.3201280242453019,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3300918291012446,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "cnn_elu",
+      "stage": "Lift/hold",
+      "current": [
+        0.3400667914085918,
+        null,
+        null
+      ],
+      "previous": [
+        0.32930541576610667,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3306277882721689,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "cnn_elu",
+      "stage": "Lift/hold",
+      "current": [
+        0.34143304266035557,
+        null,
+        null
+      ],
+      "previous": [
+        0.3406228758394718,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3179440939178069,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "cnn_elu",
+      "stage": "Lift/hold",
+      "current": [
+        0.3488505842785041,
+        null,
+        null
+      ],
+      "previous": [
+        0.32350884108907646,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3276405810481972,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "cnn_elu",
+      "stage": "Lift/hold",
+      "current": [
+        0.36087401004301184,
+        null,
+        null
+      ],
+      "previous": [
+        0.3261574192179574,
+        null,
+        null
+      ],
+      "remaining": [
+        0.31296857198079425,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "cnn_elu",
+      "stage": "Lift/hold",
+      "current": [
+        0.33338466721276444,
+        null,
+        null
+      ],
+      "previous": [
+        0.325084563344717,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3415307601292928,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "cnn_elu",
+      "stage": "Lift/hold",
+      "current": [
+        0.35317697500189144,
+        null,
+        null
+      ],
+      "previous": [
+        0.3189398869872093,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3278831404944261,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "cnn_elu",
+      "stage": "Lift/hold",
+      "trials": 275,
+      "current": [
+        0.34291255189519787,
+        0.3383563225834492,
+        0.34798333609769877
+      ],
+      "previous": [
+        0.3282379569071862,
+        0.3241263151086901,
+        0.33288667721121956
+      ],
+      "remaining": [
+        0.328849492577353,
+        0.32437147345195566,
+        0.33294534056137004
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "cnn_bilstm",
+      "stage": "Preparation",
+      "current": [
+        0.3011588404575984,
+        null,
+        null
+      ],
+      "previous": [
+        0.30875520149452823,
+        null,
+        null
+      ],
+      "remaining": [
+        0.39008596518801325,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "cnn_bilstm",
+      "stage": "Preparation",
+      "current": [
+        0.33957231013725203,
+        null,
+        null
+      ],
+      "previous": [
+        0.36938809013615054,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2910396068667372,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "cnn_bilstm",
+      "stage": "Preparation",
+      "current": [
+        0.377054950222373,
+        null,
+        null
+      ],
+      "previous": [
+        0.3378100187207262,
+        null,
+        null
+      ],
+      "remaining": [
+        0.285135035092632,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "cnn_bilstm",
+      "stage": "Preparation",
+      "current": [
+        0.27568135358807117,
+        null,
+        null
+      ],
+      "previous": [
+        0.43565320430530435,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2886654416927033,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "cnn_bilstm",
+      "stage": "Preparation",
+      "current": [
+        0.3632163442671299,
+        null,
+        null
+      ],
+      "previous": [
+        0.33867696144928533,
+        null,
+        null
+      ],
+      "remaining": [
+        0.29810668776432675,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "cnn_bilstm",
+      "stage": "Preparation",
+      "current": [
+        0.3115531352038185,
+        null,
+        null
+      ],
+      "previous": [
+        0.3603553253536423,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3280915456513564,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "cnn_bilstm",
+      "stage": "Preparation",
+      "current": [
+        0.365756977815181,
+        null,
+        null
+      ],
+      "previous": [
+        0.3145539276301861,
+        null,
+        null
+      ],
+      "remaining": [
+        0.31968910950753426,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "cnn_bilstm",
+      "stage": "Preparation",
+      "current": [
+        0.3289565133551757,
+        null,
+        null
+      ],
+      "previous": [
+        0.32619962375611067,
+        null,
+        null
+      ],
+      "remaining": [
+        0.344843870960176,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "cnn_bilstm",
+      "stage": "Preparation",
+      "current": [
+        0.29368122377329403,
+        null,
+        null
+      ],
+      "previous": [
+        0.3515114889790614,
+        null,
+        null
+      ],
+      "remaining": [
+        0.35480728383279514,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "cnn_bilstm",
+      "stage": "Preparation",
+      "current": [
+        0.3945691490338908,
+        null,
+        null
+      ],
+      "previous": [
+        0.3087816168036726,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2966492436826229,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "cnn_bilstm",
+      "stage": "Preparation",
+      "current": [
+        0.2604055078700185,
+        null,
+        null
+      ],
+      "previous": [
+        0.42755131780480343,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3120431727729738,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "cnn_bilstm",
+      "stage": "Preparation",
+      "current": [
+        0.42771171499043703,
+        null,
+        null
+      ],
+      "previous": [
+        0.2478827922604978,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3244054860745867,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "cnn_bilstm",
+      "stage": "Preparation",
+      "trials": 275,
+      "current": [
+        0.33660983505951997,
+        0.30966727618220763,
+        0.3642623469716421
+      ],
+      "previous": [
+        0.3439266307244974,
+        0.31687807683268115,
+        0.3727430203718271
+      ],
+      "remaining": [
+        0.31946353742387146,
+        0.3035795704898191,
+        0.3377986145938781
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "cnn_bilstm",
+      "stage": "Reach",
+      "current": [
+        0.2978508686646819,
+        null,
+        null
+      ],
+      "previous": [
+        0.3279795619762606,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3741695663581292,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "cnn_bilstm",
+      "stage": "Reach",
+      "current": [
+        0.3532208241522312,
+        null,
+        null
+      ],
+      "previous": [
+        0.3625189758216341,
+        null,
+        null
+      ],
+      "remaining": [
+        0.28426021089156467,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "cnn_bilstm",
+      "stage": "Reach",
+      "current": [
+        0.3281045661618312,
+        null,
+        null
+      ],
+      "previous": [
+        0.3119177656869094,
+        null,
+        null
+      ],
+      "remaining": [
+        0.35997767684360343,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "cnn_bilstm",
+      "stage": "Reach",
+      "current": [
+        0.2961410797304577,
+        null,
+        null
+      ],
+      "previous": [
+        0.37472833030753666,
+        null,
+        null
+      ],
+      "remaining": [
+        0.32913058375318843,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "cnn_bilstm",
+      "stage": "Reach",
+      "current": [
+        0.3641942162066698,
+        null,
+        null
+      ],
+      "previous": [
+        0.30083591615160304,
+        null,
+        null
+      ],
+      "remaining": [
+        0.33496987788627547,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "cnn_bilstm",
+      "stage": "Reach",
+      "current": [
+        0.3228870326032241,
+        null,
+        null
+      ],
+      "previous": [
+        0.3150404132902622,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3620725559691588,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "cnn_bilstm",
+      "stage": "Reach",
+      "current": [
+        0.34169164920846623,
+        null,
+        null
+      ],
+      "previous": [
+        0.3371086877046359,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3211996467370126,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "cnn_bilstm",
+      "stage": "Reach",
+      "current": [
+        0.3528312857573231,
+        null,
+        null
+      ],
+      "previous": [
+        0.3845465434715152,
+        null,
+        null
+      ],
+      "remaining": [
+        0.26262217729041976,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "cnn_bilstm",
+      "stage": "Reach",
+      "current": [
+        0.2823011205635137,
+        null,
+        null
+      ],
+      "previous": [
+        0.3541881839434306,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3635107019088335,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "cnn_bilstm",
+      "stage": "Reach",
+      "current": [
+        0.3655435461550951,
+        null,
+        null
+      ],
+      "previous": [
+        0.3429667149256501,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2914897529667036,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "cnn_bilstm",
+      "stage": "Reach",
+      "current": [
+        0.2732348569358389,
+        null,
+        null
+      ],
+      "previous": [
+        0.32810956814015907,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3986555753896634,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "cnn_bilstm",
+      "stage": "Reach",
+      "current": [
+        0.3989822616179784,
+        null,
+        null
+      ],
+      "previous": [
+        0.31113302567973733,
+        null,
+        null
+      ],
+      "remaining": [
+        0.28988470789045095,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "cnn_bilstm",
+      "stage": "Reach",
+      "trials": 275,
+      "current": [
+        0.33141527564644263,
+        0.3106107146149346,
+        0.3525565107989004
+      ],
+      "previous": [
+        0.33758947392494454,
+        0.3234732016091045,
+        0.35240454859816017
+      ],
+      "remaining": [
+        0.3309952528237503,
+        0.3081394098771852,
+        0.35367714995798577
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "cnn_bilstm",
+      "stage": "Loading",
+      "current": [
+        0.4011942084050841,
+        null,
+        null
+      ],
+      "previous": [
+        0.30462047913008267,
+        null,
+        null
+      ],
+      "remaining": [
+        0.29418532291634214,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "cnn_bilstm",
+      "stage": "Loading",
+      "current": [
+        0.3500610631890595,
+        null,
+        null
+      ],
+      "previous": [
+        0.3428386803716421,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3071002624928951,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "cnn_bilstm",
+      "stage": "Loading",
+      "current": [
+        0.30579027999192476,
+        null,
+        null
+      ],
+      "previous": [
+        0.38668334359924,
+        null,
+        null
+      ],
+      "remaining": [
+        0.30752638541162014,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "cnn_bilstm",
+      "stage": "Loading",
+      "current": [
+        0.3787070417569743,
+        null,
+        null
+      ],
+      "previous": [
+        0.335629368511339,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2856635841437512,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "cnn_bilstm",
+      "stage": "Loading",
+      "current": [
+        0.3607328919072946,
+        null,
+        null
+      ],
+      "previous": [
+        0.29099775943905115,
+        null,
+        null
+      ],
+      "remaining": [
+        0.34826935331026715,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "cnn_bilstm",
+      "stage": "Loading",
+      "current": [
+        0.26182530727237463,
+        null,
+        null
+      ],
+      "previous": [
+        0.29579289723187685,
+        null,
+        null
+      ],
+      "remaining": [
+        0.4423817880451679,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "cnn_bilstm",
+      "stage": "Loading",
+      "current": [
+        0.4077489682369762,
+        null,
+        null
+      ],
+      "previous": [
+        0.3499352892653809,
+        null,
+        null
+      ],
+      "remaining": [
+        0.24231574254938296,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "cnn_bilstm",
+      "stage": "Loading",
+      "current": [
+        0.3548413884515564,
+        null,
+        null
+      ],
+      "previous": [
+        0.31914256582967937,
+        null,
+        null
+      ],
+      "remaining": [
+        0.32601604719335836,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "cnn_bilstm",
+      "stage": "Loading",
+      "current": [
+        0.32945038745593697,
+        null,
+        null
+      ],
+      "previous": [
+        0.36084919769523865,
+        null,
+        null
+      ],
+      "remaining": [
+        0.30970041691843003,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "cnn_bilstm",
+      "stage": "Loading",
+      "current": [
+        0.3382174927327368,
+        null,
+        null
+      ],
+      "previous": [
+        0.32092914047340554,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3408533655520942,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "cnn_bilstm",
+      "stage": "Loading",
+      "current": [
+        0.3296689096217354,
+        null,
+        null
+      ],
+      "previous": [
+        0.3462665192782879,
+        null,
+        null
+      ],
+      "remaining": [
+        0.32406456768512726,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "cnn_bilstm",
+      "stage": "Loading",
+      "current": [
+        0.38744230413188535,
+        null,
+        null
+      ],
+      "previous": [
+        0.26018042024224997,
+        null,
+        null
+      ],
+      "remaining": [
+        0.35237726507087547,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "cnn_bilstm",
+      "stage": "Loading",
+      "trials": 275,
+      "current": [
+        0.35047335359612825,
+        0.32746990800326414,
+        0.3715460649777756
+      ],
+      "previous": [
+        0.3261554717556228,
+        0.3071923673073696,
+        0.3446873001282155
+      ],
+      "remaining": [
+        0.3233711751074427,
+        0.29880904651783763,
+        0.3509438988931598
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "cnn_bilstm",
+      "stage": "Lift/hold",
+      "current": [
+        0.31899479983581436,
+        null,
+        null
+      ],
+      "previous": [
+        0.32663353398028344,
+        null,
+        null
+      ],
+      "remaining": [
+        0.35437167570408845,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "cnn_bilstm",
+      "stage": "Lift/hold",
+      "current": [
+        0.3502162884688005,
+        null,
+        null
+      ],
+      "previous": [
+        0.3597009511043628,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2900827587582171,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "cnn_bilstm",
+      "stage": "Lift/hold",
+      "current": [
+        0.3311459037164847,
+        null,
+        null
+      ],
+      "previous": [
+        0.39062547714759904,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2782286110644539,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "cnn_bilstm",
+      "stage": "Lift/hold",
+      "current": [
+        0.33320608098680776,
+        null,
+        null
+      ],
+      "previous": [
+        0.33332110568881035,
+        null,
+        null
+      ],
+      "remaining": [
+        0.33347281404874396,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "cnn_bilstm",
+      "stage": "Lift/hold",
+      "current": [
+        0.383849094932278,
+        null,
+        null
+      ],
+      "previous": [
+        0.32177401209870976,
+        null,
+        null
+      ],
+      "remaining": [
+        0.29437688924372196,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "cnn_bilstm",
+      "stage": "Lift/hold",
+      "current": [
+        0.3571004569530487,
+        null,
+        null
+      ],
+      "previous": [
+        0.2626466316481431,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3802529262999694,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "cnn_bilstm",
+      "stage": "Lift/hold",
+      "current": [
+        0.3628313872549269,
+        null,
+        null
+      ],
+      "previous": [
+        0.33489949628710747,
+        null,
+        null
+      ],
+      "remaining": [
+        0.30226913984451026,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "cnn_bilstm",
+      "stage": "Lift/hold",
+      "current": [
+        0.3527446109801531,
+        null,
+        null
+      ],
+      "previous": [
+        0.332745850396653,
+        null,
+        null
+      ],
+      "remaining": [
+        0.31450953784709174,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "cnn_bilstm",
+      "stage": "Lift/hold",
+      "current": [
+        0.37571629861162764,
+        null,
+        null
+      ],
+      "previous": [
+        0.3400726609138978,
+        null,
+        null
+      ],
+      "remaining": [
+        0.28421103737006587,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "cnn_bilstm",
+      "stage": "Lift/hold",
+      "current": [
+        0.34980480228033334,
+        null,
+        null
+      ],
+      "previous": [
+        0.3115173112601042,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3386778977389137,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "cnn_bilstm",
+      "stage": "Lift/hold",
+      "current": [
+        0.2993892828623454,
+        null,
+        null
+      ],
+      "previous": [
+        0.3325159763917327,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3680947410563628,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "cnn_bilstm",
+      "stage": "Lift/hold",
+      "current": [
+        0.36659537566204864,
+        null,
+        null
+      ],
+      "previous": [
+        0.32165239316721755,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3117522168904543,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "cnn_bilstm",
+      "stage": "Lift/hold",
+      "trials": 275,
+      "current": [
+        0.3484661985453891,
+        0.33503762697631223,
+        0.360952850425949
+      ],
+      "previous": [
+        0.3306754500070518,
+        0.31442122914315274,
+        0.346641720155323
+      ],
+      "remaining": [
+        0.3208583538222161,
+        0.3032406095966171,
+        0.33935440433517755
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "timing_only",
+      "stage": "Preparation",
+      "current": [
+        0.3327327501257198,
+        null,
+        null
+      ],
+      "previous": [
+        0.3311684637227164,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3360987861515638,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "timing_only",
+      "stage": "Preparation",
+      "current": [
+        0.33336708629151485,
+        null,
+        null
+      ],
+      "previous": [
+        0.3330530009108807,
+        null,
+        null
+      ],
+      "remaining": [
+        0.33357991279760446,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "timing_only",
+      "stage": "Preparation",
+      "current": [
+        0.3275001189506475,
+        null,
+        null
+      ],
+      "previous": [
+        0.3370303808096124,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3354695002397401,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "timing_only",
+      "stage": "Preparation",
+      "current": [
+        0.33978236321077193,
+        null,
+        null
+      ],
+      "previous": [
+        0.33755622864827645,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3226614081409516,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "timing_only",
+      "stage": "Preparation",
+      "current": [
+        0.3656652355707069,
+        null,
+        null
+      ],
+      "previous": [
+        0.31810606849384215,
+        null,
+        null
+      ],
+      "remaining": [
+        0.31622869593545094,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "timing_only",
+      "stage": "Preparation",
+      "current": [
+        0.33419306262734244,
+        null,
+        null
+      ],
+      "previous": [
+        0.33338116172639753,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3324257756462599,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "timing_only",
+      "stage": "Preparation",
+      "current": [
+        0.3333950329508825,
+        null,
+        null
+      ],
+      "previous": [
+        0.3333905815919267,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3332143854571908,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "timing_only",
+      "stage": "Preparation",
+      "current": [
+        0.3298373787968035,
+        null,
+        null
+      ],
+      "previous": [
+        0.33418082420664974,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3359817969965467,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "timing_only",
+      "stage": "Preparation",
+      "current": [
+        0.33361008589795804,
+        null,
+        null
+      ],
+      "previous": [
+        0.33322766609195825,
+        null,
+        null
+      ],
+      "remaining": [
+        0.33316224801008376,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "timing_only",
+      "stage": "Preparation",
+      "current": [
+        0.3320797517040212,
+        null,
+        null
+      ],
+      "previous": [
+        0.3367264245618937,
+        null,
+        null
+      ],
+      "remaining": [
+        0.33119382373408507,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "timing_only",
+      "stage": "Preparation",
+      "current": [
+        0.333538138045798,
+        null,
+        null
+      ],
+      "previous": [
+        0.3332756884016461,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3331861735525558,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "timing_only",
+      "stage": "Preparation",
+      "current": [
+        0.3361047674451285,
+        null,
+        null
+      ],
+      "previous": [
+        0.3308328602967366,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3330623722581349,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "timing_only",
+      "stage": "Preparation",
+      "trials": 275,
+      "current": [
+        0.33598381430144125,
+        0.33203535264567957,
+        0.34208316295568775
+      ],
+      "previous": [
+        0.33266077912187814,
+        0.3295108117402786,
+        0.33492811906335285
+      ],
+      "remaining": [
+        0.33135540657668067,
+        0.32767760536264334,
+        0.3340690128319466
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "timing_only",
+      "stage": "Reach",
+      "current": [
+        0.332905763254666,
+        null,
+        null
+      ],
+      "previous": [
+        0.3324258436018001,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3346683931435339,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "timing_only",
+      "stage": "Reach",
+      "current": [
+        0.33454582649587866,
+        null,
+        null
+      ],
+      "previous": [
+        0.3327267337932158,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3327274397109055,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "timing_only",
+      "stage": "Reach",
+      "current": [
+        0.3385264458591513,
+        null,
+        null
+      ],
+      "previous": [
+        0.3261294951660485,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3353440589748002,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "timing_only",
+      "stage": "Reach",
+      "current": [
+        0.3338418726377485,
+        null,
+        null
+      ],
+      "previous": [
+        0.3285693651087174,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3375887622535341,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "timing_only",
+      "stage": "Reach",
+      "current": [
+        0.3375360244140328,
+        null,
+        null
+      ],
+      "previous": [
+        0.3321111635795017,
+        null,
+        null
+      ],
+      "remaining": [
+        0.33035281200646555,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "timing_only",
+      "stage": "Reach",
+      "current": [
+        0.33353582665340326,
+        null,
+        null
+      ],
+      "previous": [
+        0.33324271145488793,
+        null,
+        null
+      ],
+      "remaining": [
+        0.33322146189170876,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "timing_only",
+      "stage": "Reach",
+      "current": [
+        0.32763813564867433,
+        null,
+        null
+      ],
+      "previous": [
+        0.3299698266381667,
+        null,
+        null
+      ],
+      "remaining": [
+        0.342392037713159,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "timing_only",
+      "stage": "Reach",
+      "current": [
+        0.33405097376670306,
+        null,
+        null
+      ],
+      "previous": [
+        0.3355867803290296,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3303622459042673,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "timing_only",
+      "stage": "Reach",
+      "current": [
+        0.33329256496143655,
+        null,
+        null
+      ],
+      "previous": [
+        0.33333474525334933,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3333726897852141,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "timing_only",
+      "stage": "Reach",
+      "current": [
+        0.33360175429955624,
+        null,
+        null
+      ],
+      "previous": [
+        0.33250096606052765,
+        null,
+        null
+      ],
+      "remaining": [
+        0.33389727963991606,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "timing_only",
+      "stage": "Reach",
+      "current": [
+        0.34129438523709305,
+        null,
+        null
+      ],
+      "previous": [
+        0.3321457794775628,
+        null,
+        null
+      ],
+      "remaining": [
+        0.32655983528534416,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "timing_only",
+      "stage": "Reach",
+      "current": [
+        0.33354775468311093,
+        null,
+        null
+      ],
+      "previous": [
+        0.333366082987389,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3330861623295001,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "timing_only",
+      "stage": "Reach",
+      "trials": 275,
+      "current": [
+        0.3345264439926212,
+        0.3326593592704113,
+        0.33636081266202356
+      ],
+      "previous": [
+        0.33184245778751637,
+        0.33039534294338246,
+        0.33307826909747723
+      ],
+      "remaining": [
+        0.3336310982198623,
+        0.3315468995132382,
+        0.3358648424525447
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "timing_only",
+      "stage": "Loading",
+      "current": [
+        0.7681666844194327,
+        null,
+        null
+      ],
+      "previous": [
+        0.09769188345397593,
+        null,
+        null
+      ],
+      "remaining": [
+        0.13414143212659133,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "timing_only",
+      "stage": "Loading",
+      "current": [
+        0.6530360288377866,
+        null,
+        null
+      ],
+      "previous": [
+        0.12910671570198226,
+        null,
+        null
+      ],
+      "remaining": [
+        0.21785725546023124,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "timing_only",
+      "stage": "Loading",
+      "current": [
+        0.6162249109810193,
+        null,
+        null
+      ],
+      "previous": [
+        0.16318687945568092,
+        null,
+        null
+      ],
+      "remaining": [
+        0.22058820956329975,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "timing_only",
+      "stage": "Loading",
+      "current": [
+        0.6601514193180102,
+        null,
+        null
+      ],
+      "previous": [
+        0.15593484331659455,
+        null,
+        null
+      ],
+      "remaining": [
+        0.18391373736539526,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "timing_only",
+      "stage": "Loading",
+      "current": [
+        0.6987386773857339,
+        null,
+        null
+      ],
+      "previous": [
+        0.147084509868692,
+        null,
+        null
+      ],
+      "remaining": [
+        0.15417681274557396,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "timing_only",
+      "stage": "Loading",
+      "current": [
+        0.6577265620854803,
+        null,
+        null
+      ],
+      "previous": [
+        0.16470779292352541,
+        null,
+        null
+      ],
+      "remaining": [
+        0.17756564499099414,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "timing_only",
+      "stage": "Loading",
+      "current": [
+        0.4750684832373255,
+        null,
+        null
+      ],
+      "previous": [
+        0.2604564295315606,
+        null,
+        null
+      ],
+      "remaining": [
+        0.26447508723111385,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "timing_only",
+      "stage": "Loading",
+      "current": [
+        0.543861630057345,
+        null,
+        null
+      ],
+      "previous": [
+        0.20940219325711348,
+        null,
+        null
+      ],
+      "remaining": [
+        0.24673617668554146,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "timing_only",
+      "stage": "Loading",
+      "current": [
+        0.7254053675894002,
+        null,
+        null
+      ],
+      "previous": [
+        0.1280783465368932,
+        null,
+        null
+      ],
+      "remaining": [
+        0.14651628587370646,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "timing_only",
+      "stage": "Loading",
+      "current": [
+        0.576680878655978,
+        null,
+        null
+      ],
+      "previous": [
+        0.1936627568883639,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2296563644556581,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "timing_only",
+      "stage": "Loading",
+      "current": [
+        0.7471377612415772,
+        null,
+        null
+      ],
+      "previous": [
+        0.08656298820611068,
+        null,
+        null
+      ],
+      "remaining": [
+        0.1662992505523123,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "timing_only",
+      "stage": "Loading",
+      "current": [
+        0.5420556092241058,
+        null,
+        null
+      ],
+      "previous": [
+        0.21497709524680167,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2429672955290926,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "timing_only",
+      "stage": "Loading",
+      "trials": 275,
+      "current": [
+        0.6386878344194328,
+        0.5885637007779021,
+        0.6867039133952555
+      ],
+      "previous": [
+        0.16257103619894123,
+        0.13626967603243179,
+        0.1906896441723769
+      ],
+      "remaining": [
+        0.1987411293816259,
+        0.17480879925512685,
+        0.22228724356802843
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "timing_only",
+      "stage": "Lift/hold",
+      "current": [
+        0.46375274305870035,
+        null,
+        null
+      ],
+      "previous": [
+        0.2623260200987516,
+        null,
+        null
+      ],
+      "remaining": [
+        0.273921236842548,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "timing_only",
+      "stage": "Lift/hold",
+      "current": [
+        0.35321668096686737,
+        null,
+        null
+      ],
+      "previous": [
+        0.3175926021869299,
+        null,
+        null
+      ],
+      "remaining": [
+        0.32919071684620266,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "timing_only",
+      "stage": "Lift/hold",
+      "current": [
+        0.3558259670245029,
+        null,
+        null
+      ],
+      "previous": [
+        0.3200527132878721,
+        null,
+        null
+      ],
+      "remaining": [
+        0.32412131968762503,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "timing_only",
+      "stage": "Lift/hold",
+      "current": [
+        0.4907372134633732,
+        null,
+        null
+      ],
+      "previous": [
+        0.23989554740913613,
+        null,
+        null
+      ],
+      "remaining": [
+        0.26936723912749083,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "timing_only",
+      "stage": "Lift/hold",
+      "current": [
+        0.35583150967961336,
+        null,
+        null
+      ],
+      "previous": [
+        0.31653998811214373,
+        null,
+        null
+      ],
+      "remaining": [
+        0.32762850220824297,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "timing_only",
+      "stage": "Lift/hold",
+      "current": [
+        0.39247271374540166,
+        null,
+        null
+      ],
+      "previous": [
+        0.29011518466123787,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3174121015933604,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "timing_only",
+      "stage": "Lift/hold",
+      "current": [
+        0.5344532843023256,
+        null,
+        null
+      ],
+      "previous": [
+        0.21518143193604708,
+        null,
+        null
+      ],
+      "remaining": [
+        0.25036528376162737,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "timing_only",
+      "stage": "Lift/hold",
+      "current": [
+        0.3767519588822828,
+        null,
+        null
+      ],
+      "previous": [
+        0.30058709251677307,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3226609486009442,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "timing_only",
+      "stage": "Lift/hold",
+      "current": [
+        0.42158745539646225,
+        null,
+        null
+      ],
+      "previous": [
+        0.2829228599092743,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2954896846942635,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "timing_only",
+      "stage": "Lift/hold",
+      "current": [
+        0.36876951635541205,
+        null,
+        null
+      ],
+      "previous": [
+        0.3038970262726288,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3273334573719592,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "timing_only",
+      "stage": "Lift/hold",
+      "current": [
+        0.42345114253685806,
+        null,
+        null
+      ],
+      "previous": [
+        0.26839815489072977,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3081507025724121,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "timing_only",
+      "stage": "Lift/hold",
+      "current": [
+        0.44649868791521913,
+        null,
+        null
+      ],
+      "previous": [
+        0.2593140051167234,
+        null,
+        null
+      ],
+      "remaining": [
+        0.29418730696805745,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "timing_only",
+      "stage": "Lift/hold",
+      "trials": 275,
+      "current": [
+        0.41527907277725157,
+        0.3852930675046118,
+        0.44889275188715544
+      ],
+      "previous": [
+        0.2814018855331873,
+        0.2627888045402238,
+        0.2985203008881972
+      ],
+      "remaining": [
+        0.3033190416895612,
+        0.28794133886575246,
+        0.3167744896029437
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "previous_weight",
+      "stage": "Preparation",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "previous_weight",
+      "stage": "Preparation",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "previous_weight",
+      "stage": "Preparation",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "previous_weight",
+      "stage": "Preparation",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "previous_weight",
+      "stage": "Preparation",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "previous_weight",
+      "stage": "Preparation",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "previous_weight",
+      "stage": "Preparation",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "previous_weight",
+      "stage": "Preparation",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "previous_weight",
+      "stage": "Preparation",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "previous_weight",
+      "stage": "Preparation",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "previous_weight",
+      "stage": "Preparation",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "previous_weight",
+      "stage": "Preparation",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "previous_weight",
+      "stage": "Preparation",
+      "trials": 275,
+      "current": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "previous": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "remaining": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "previous_weight",
+      "stage": "Reach",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "previous_weight",
+      "stage": "Reach",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "previous_weight",
+      "stage": "Reach",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "previous_weight",
+      "stage": "Reach",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "previous_weight",
+      "stage": "Reach",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "previous_weight",
+      "stage": "Reach",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "previous_weight",
+      "stage": "Reach",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "previous_weight",
+      "stage": "Reach",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "previous_weight",
+      "stage": "Reach",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "previous_weight",
+      "stage": "Reach",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "previous_weight",
+      "stage": "Reach",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "previous_weight",
+      "stage": "Reach",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "previous_weight",
+      "stage": "Reach",
+      "trials": 275,
+      "current": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "previous": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "remaining": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "previous_weight",
+      "stage": "Loading",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "previous_weight",
+      "stage": "Loading",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "previous_weight",
+      "stage": "Loading",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "previous_weight",
+      "stage": "Loading",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "previous_weight",
+      "stage": "Loading",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "previous_weight",
+      "stage": "Loading",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "previous_weight",
+      "stage": "Loading",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "previous_weight",
+      "stage": "Loading",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "previous_weight",
+      "stage": "Loading",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "previous_weight",
+      "stage": "Loading",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "previous_weight",
+      "stage": "Loading",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "previous_weight",
+      "stage": "Loading",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "previous_weight",
+      "stage": "Loading",
+      "trials": 275,
+      "current": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "previous": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "remaining": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "previous_weight",
+      "stage": "Lift/hold",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "previous_weight",
+      "stage": "Lift/hold",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "previous_weight",
+      "stage": "Lift/hold",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "previous_weight",
+      "stage": "Lift/hold",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "previous_weight",
+      "stage": "Lift/hold",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "previous_weight",
+      "stage": "Lift/hold",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "previous_weight",
+      "stage": "Lift/hold",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "previous_weight",
+      "stage": "Lift/hold",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "previous_weight",
+      "stage": "Lift/hold",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "previous_weight",
+      "stage": "Lift/hold",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "previous_weight",
+      "stage": "Lift/hold",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "previous_weight",
+      "stage": "Lift/hold",
+      "current": [
+        0.0,
+        null,
+        null
+      ],
+      "previous": [
+        1.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "previous_weight",
+      "stage": "Lift/hold",
+      "trials": 275,
+      "current": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "previous": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "remaining": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "schedule",
+      "stage": "Preparation",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "schedule",
+      "stage": "Preparation",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "schedule",
+      "stage": "Preparation",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "schedule",
+      "stage": "Preparation",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "schedule",
+      "stage": "Preparation",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "schedule",
+      "stage": "Preparation",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "schedule",
+      "stage": "Preparation",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "schedule",
+      "stage": "Preparation",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "schedule",
+      "stage": "Preparation",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "schedule",
+      "stage": "Preparation",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "schedule",
+      "stage": "Preparation",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "schedule",
+      "stage": "Preparation",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "schedule",
+      "stage": "Preparation",
+      "trials": 275,
+      "current": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "previous": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "remaining": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "schedule",
+      "stage": "Reach",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "schedule",
+      "stage": "Reach",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "schedule",
+      "stage": "Reach",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "schedule",
+      "stage": "Reach",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "schedule",
+      "stage": "Reach",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "schedule",
+      "stage": "Reach",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "schedule",
+      "stage": "Reach",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "schedule",
+      "stage": "Reach",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "schedule",
+      "stage": "Reach",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "schedule",
+      "stage": "Reach",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "schedule",
+      "stage": "Reach",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "schedule",
+      "stage": "Reach",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "schedule",
+      "stage": "Reach",
+      "trials": 275,
+      "current": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "previous": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "remaining": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "schedule",
+      "stage": "Loading",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "schedule",
+      "stage": "Loading",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "schedule",
+      "stage": "Loading",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "schedule",
+      "stage": "Loading",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "schedule",
+      "stage": "Loading",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "schedule",
+      "stage": "Loading",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "schedule",
+      "stage": "Loading",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "schedule",
+      "stage": "Loading",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "schedule",
+      "stage": "Loading",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "schedule",
+      "stage": "Loading",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "schedule",
+      "stage": "Loading",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "schedule",
+      "stage": "Loading",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "schedule",
+      "stage": "Loading",
+      "trials": 275,
+      "current": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "previous": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "remaining": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "schedule",
+      "stage": "Lift/hold",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "schedule",
+      "stage": "Lift/hold",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "schedule",
+      "stage": "Lift/hold",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "schedule",
+      "stage": "Lift/hold",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "schedule",
+      "stage": "Lift/hold",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "schedule",
+      "stage": "Lift/hold",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "schedule",
+      "stage": "Lift/hold",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "schedule",
+      "stage": "Lift/hold",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "schedule",
+      "stage": "Lift/hold",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "schedule",
+      "stage": "Lift/hold",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "schedule",
+      "stage": "Lift/hold",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "schedule",
+      "stage": "Lift/hold",
+      "current": [
+        1.0,
+        null,
+        null
+      ],
+      "previous": [
+        0.0,
+        null,
+        null
+      ],
+      "remaining": [
+        0.0,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "schedule",
+      "stage": "Lift/hold",
+      "trials": 275,
+      "current": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "previous": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "remaining": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "logistic_plus_duration",
+      "stage": "Preparation",
+      "current": [
+        0.30497146573226247,
+        null,
+        null
+      ],
+      "previous": [
+        0.27955382325030353,
+        null,
+        null
+      ],
+      "remaining": [
+        0.41547471101743394,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "logistic_plus_duration",
+      "stage": "Preparation",
+      "current": [
+        0.24769498705054727,
+        null,
+        null
+      ],
+      "previous": [
+        0.42207819647862393,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3302268164708288,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "logistic_plus_duration",
+      "stage": "Preparation",
+      "current": [
+        0.40043887764931235,
+        null,
+        null
+      ],
+      "previous": [
+        0.34196787558659075,
+        null,
+        null
+      ],
+      "remaining": [
+        0.25759324676409684,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "logistic_plus_duration",
+      "stage": "Preparation",
+      "current": [
+        0.3967685473312513,
+        null,
+        null
+      ],
+      "previous": [
+        0.4285242543036303,
+        null,
+        null
+      ],
+      "remaining": [
+        0.17470719836511842,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "logistic_plus_duration",
+      "stage": "Preparation",
+      "current": [
+        0.3563956587326687,
+        null,
+        null
+      ],
+      "previous": [
+        0.2965458591430073,
+        null,
+        null
+      ],
+      "remaining": [
+        0.34705848212432394,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "logistic_plus_duration",
+      "stage": "Preparation",
+      "current": [
+        0.292458650663838,
+        null,
+        null
+      ],
+      "previous": [
+        0.39152427710851306,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3160170722276489,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "logistic_plus_duration",
+      "stage": "Preparation",
+      "current": [
+        0.33768247405934826,
+        null,
+        null
+      ],
+      "previous": [
+        0.3645967238530732,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2977208020875786,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "logistic_plus_duration",
+      "stage": "Preparation",
+      "current": [
+        0.31778245774899644,
+        null,
+        null
+      ],
+      "previous": [
+        0.34496774307416506,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3372497991768386,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "logistic_plus_duration",
+      "stage": "Preparation",
+      "current": [
+        0.3197410974841243,
+        null,
+        null
+      ],
+      "previous": [
+        0.35730919540796396,
+        null,
+        null
+      ],
+      "remaining": [
+        0.32294970710791165,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "logistic_plus_duration",
+      "stage": "Preparation",
+      "current": [
+        0.35016723813977707,
+        null,
+        null
+      ],
+      "previous": [
+        0.3385140008549002,
+        null,
+        null
+      ],
+      "remaining": [
+        0.31131876100532274,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "logistic_plus_duration",
+      "stage": "Preparation",
+      "current": [
+        0.25369078299270675,
+        null,
+        null
+      ],
+      "previous": [
+        0.42144810386159426,
+        null,
+        null
+      ],
+      "remaining": [
+        0.324861113145699,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "logistic_plus_duration",
+      "stage": "Preparation",
+      "current": [
+        0.3790436153276744,
+        null,
+        null
+      ],
+      "previous": [
+        0.30059004787861815,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3203663367937075,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "logistic_plus_duration",
+      "stage": "Preparation",
+      "trials": 275,
+      "current": [
+        0.3297363210760423,
+        0.30241060252948526,
+        0.35718548783521104
+      ],
+      "previous": [
+        0.3573016750667486,
+        0.3296589097916073,
+        0.38473161418678425
+      ],
+      "remaining": [
+        0.3129620038572091,
+        0.2786942687842768,
+        0.3418303212309075
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "logistic_plus_duration",
+      "stage": "Reach",
+      "current": [
+        0.3479577316249356,
+        null,
+        null
+      ],
+      "previous": [
+        0.3124771381611841,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3395651302138804,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "logistic_plus_duration",
+      "stage": "Reach",
+      "current": [
+        0.3656185599401467,
+        null,
+        null
+      ],
+      "previous": [
+        0.29121007861455445,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3431713614452989,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "logistic_plus_duration",
+      "stage": "Reach",
+      "current": [
+        0.31002514278720217,
+        null,
+        null
+      ],
+      "previous": [
+        0.3133302566880794,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3766446005247183,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "logistic_plus_duration",
+      "stage": "Reach",
+      "current": [
+        0.35811929997071834,
+        null,
+        null
+      ],
+      "previous": [
+        0.3511101033581305,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2907705966711512,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "logistic_plus_duration",
+      "stage": "Reach",
+      "current": [
+        0.4350359414644018,
+        null,
+        null
+      ],
+      "previous": [
+        0.28025255017056533,
+        null,
+        null
+      ],
+      "remaining": [
+        0.28471150836503295,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "logistic_plus_duration",
+      "stage": "Reach",
+      "current": [
+        0.2973462678800819,
+        null,
+        null
+      ],
+      "previous": [
+        0.3394297176124534,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3632240145074648,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "logistic_plus_duration",
+      "stage": "Reach",
+      "current": [
+        0.3755551712781375,
+        null,
+        null
+      ],
+      "previous": [
+        0.3655449460777949,
+        null,
+        null
+      ],
+      "remaining": [
+        0.25889988264406766,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "logistic_plus_duration",
+      "stage": "Reach",
+      "current": [
+        0.3240841155156728,
+        null,
+        null
+      ],
+      "previous": [
+        0.41954370737669056,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2563721771076367,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "logistic_plus_duration",
+      "stage": "Reach",
+      "current": [
+        0.40816906323753793,
+        null,
+        null
+      ],
+      "previous": [
+        0.2513554628595827,
+        null,
+        null
+      ],
+      "remaining": [
+        0.34047547390287924,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "logistic_plus_duration",
+      "stage": "Reach",
+      "current": [
+        0.3837590376397475,
+        null,
+        null
+      ],
+      "previous": [
+        0.36382855224941335,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2524124101108392,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "logistic_plus_duration",
+      "stage": "Reach",
+      "current": [
+        0.20107537296616262,
+        null,
+        null
+      ],
+      "previous": [
+        0.34497697292071366,
+        null,
+        null
+      ],
+      "remaining": [
+        0.4539476541131238,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "logistic_plus_duration",
+      "stage": "Reach",
+      "current": [
+        0.3653379111621364,
+        null,
+        null
+      ],
+      "previous": [
+        0.31436559084536214,
+        null,
+        null
+      ],
+      "remaining": [
+        0.32029649799250154,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "logistic_plus_duration",
+      "stage": "Reach",
+      "trials": 275,
+      "current": [
+        0.34767363462224016,
+        0.3135903325022999,
+        0.377743375036647
+      ],
+      "previous": [
+        0.32895208974454365,
+        0.3052336871741823,
+        0.3530563921202436
+      ],
+      "remaining": [
+        0.32337427563321625,
+        0.29305241496629914,
+        0.3560908882870657
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "logistic_plus_duration",
+      "stage": "Loading",
+      "current": [
+        0.5463286970244652,
+        null,
+        null
+      ],
+      "previous": [
+        0.20944320554948162,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2442280974260532,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "logistic_plus_duration",
+      "stage": "Loading",
+      "current": [
+        0.6206049573305444,
+        null,
+        null
+      ],
+      "previous": [
+        0.2166960140626333,
+        null,
+        null
+      ],
+      "remaining": [
+        0.1626990286068222,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "logistic_plus_duration",
+      "stage": "Loading",
+      "current": [
+        0.4894516924957773,
+        null,
+        null
+      ],
+      "previous": [
+        0.2252301096560219,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2853181978482007,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "logistic_plus_duration",
+      "stage": "Loading",
+      "current": [
+        0.5480462872253238,
+        null,
+        null
+      ],
+      "previous": [
+        0.20407747533455087,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2478762374401253,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "logistic_plus_duration",
+      "stage": "Loading",
+      "current": [
+        0.486912037697896,
+        null,
+        null
+      ],
+      "previous": [
+        0.22921421939721176,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2838737429048923,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "logistic_plus_duration",
+      "stage": "Loading",
+      "current": [
+        0.3814175127144573,
+        null,
+        null
+      ],
+      "previous": [
+        0.30795612086230045,
+        null,
+        null
+      ],
+      "remaining": [
+        0.31062636642324226,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "logistic_plus_duration",
+      "stage": "Loading",
+      "current": [
+        0.4035359244729093,
+        null,
+        null
+      ],
+      "previous": [
+        0.31763990326731784,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2788241722597728,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "logistic_plus_duration",
+      "stage": "Loading",
+      "current": [
+        0.4299538640345196,
+        null,
+        null
+      ],
+      "previous": [
+        0.23823167395265454,
+        null,
+        null
+      ],
+      "remaining": [
+        0.33181446201282583,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "logistic_plus_duration",
+      "stage": "Loading",
+      "current": [
+        0.4175567125173442,
+        null,
+        null
+      ],
+      "previous": [
+        0.306769495759693,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2756737917229628,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "logistic_plus_duration",
+      "stage": "Loading",
+      "current": [
+        0.4771663569879608,
+        null,
+        null
+      ],
+      "previous": [
+        0.3699398859560912,
+        null,
+        null
+      ],
+      "remaining": [
+        0.15289375705594802,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "logistic_plus_duration",
+      "stage": "Loading",
+      "current": [
+        0.5610532138558789,
+        null,
+        null
+      ],
+      "previous": [
+        0.2555813792121397,
+        null,
+        null
+      ],
+      "remaining": [
+        0.18336540693198142,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "logistic_plus_duration",
+      "stage": "Loading",
+      "current": [
+        0.5190002520844089,
+        null,
+        null
+      ],
+      "previous": [
+        0.19289432291831832,
+        null,
+        null
+      ],
+      "remaining": [
+        0.28810542499727276,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "logistic_plus_duration",
+      "stage": "Loading",
+      "trials": 275,
+      "current": [
+        0.4900856257034571,
+        0.45170713462232087,
+        0.5294837058181695
+      ],
+      "previous": [
+        0.2561394838273679,
+        0.22789935557773844,
+        0.28775341691109935
+      ],
+      "remaining": [
+        0.25377489046917495,
+        0.22134978952190534,
+        0.28303550970920527
+      ]
+    },
+    {
+      "participant": "P1",
+      "model": "logistic_plus_duration",
+      "stage": "Lift/hold",
+      "current": [
+        0.3586301071338149,
+        null,
+        null
+      ],
+      "previous": [
+        0.29108783898631446,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3502820538798706,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P2",
+      "model": "logistic_plus_duration",
+      "stage": "Lift/hold",
+      "current": [
+        0.3712277425878938,
+        null,
+        null
+      ],
+      "previous": [
+        0.3473085982354331,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2814636591766731,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P3",
+      "model": "logistic_plus_duration",
+      "stage": "Lift/hold",
+      "current": [
+        0.3386890766363293,
+        null,
+        null
+      ],
+      "previous": [
+        0.33286734120142986,
+        null,
+        null
+      ],
+      "remaining": [
+        0.32844358216224073,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P4",
+      "model": "logistic_plus_duration",
+      "stage": "Lift/hold",
+      "current": [
+        0.46671687791772376,
+        null,
+        null
+      ],
+      "previous": [
+        0.23155511681873708,
+        null,
+        null
+      ],
+      "remaining": [
+        0.3017280052635391,
+        null,
+        null
+      ],
+      "trials": 22
+    },
+    {
+      "participant": "P5",
+      "model": "logistic_plus_duration",
+      "stage": "Lift/hold",
+      "current": [
+        0.48656382724938996,
+        null,
+        null
+      ],
+      "previous": [
+        0.24198118423376735,
+        null,
+        null
+      ],
+      "remaining": [
+        0.27145498851684263,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P6",
+      "model": "logistic_plus_duration",
+      "stage": "Lift/hold",
+      "current": [
+        0.37693830461887656,
+        null,
+        null
+      ],
+      "previous": [
+        0.32962577833634205,
+        null,
+        null
+      ],
+      "remaining": [
+        0.2934359170447815,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P7",
+      "model": "logistic_plus_duration",
+      "stage": "Lift/hold",
+      "current": [
+        0.5056319556294447,
+        null,
+        null
+      ],
+      "previous": [
+        0.28721601252464585,
+        null,
+        null
+      ],
+      "remaining": [
+        0.20715203184590947,
+        null,
+        null
+      ],
+      "trials": 20
+    },
+    {
+      "participant": "P8",
+      "model": "logistic_plus_duration",
+      "stage": "Lift/hold",
+      "current": [
+        0.38474522107966763,
+        null,
+        null
+      ],
+      "previous": [
+        0.2684445784844703,
+        null,
+        null
+      ],
+      "remaining": [
+        0.346810200435862,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P9",
+      "model": "logistic_plus_duration",
+      "stage": "Lift/hold",
+      "current": [
+        0.40571782262890393,
+        null,
+        null
+      ],
+      "previous": [
+        0.25951432101940514,
+        null,
+        null
+      ],
+      "remaining": [
+        0.33476785635169093,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P10",
+      "model": "logistic_plus_duration",
+      "stage": "Lift/hold",
+      "current": [
+        0.4383880422251018,
+        null,
+        null
+      ],
+      "previous": [
+        0.28153625907548835,
+        null,
+        null
+      ],
+      "remaining": [
+        0.28007569869940985,
+        null,
+        null
+      ],
+      "trials": 23
+    },
+    {
+      "participant": "P11",
+      "model": "logistic_plus_duration",
+      "stage": "Lift/hold",
+      "current": [
+        0.337142643234625,
+        null,
+        null
+      ],
+      "previous": [
+        0.3108252003936292,
+        null,
+        null
+      ],
+      "remaining": [
+        0.35203215637174573,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "P12",
+      "model": "logistic_plus_duration",
+      "stage": "Lift/hold",
+      "current": [
+        0.39800292137622845,
+        null,
+        null
+      ],
+      "previous": [
+        0.2978246410523065,
+        null,
+        null
+      ],
+      "remaining": [
+        0.30417243757146506,
+        null,
+        null
+      ],
+      "trials": 24
+    },
+    {
+      "participant": "Cohort (P1\u2013P12)",
+      "model": "logistic_plus_duration",
+      "stage": "Lift/hold",
+      "trials": 275,
+      "current": [
+        0.40569954519316664,
+        0.3763899708508066,
+        0.43768957780888595
+      ],
+      "previous": [
+        0.28998223919683075,
+        0.2699751444679257,
+        0.3094218842297069
+      ],
+      "remaining": [
+        0.30431821561000255,
+        0.28026690921833575,
+        0.32620640544941687
+      ]
+    }
+  ],
+  "verification": {
+    "status": "passed",
+    "matched_archived_preference_intervals": 32,
+    "prediction_sha256": "1c8a24e175fbc7f49d7a9fa202258274edb4a2a8cbd4baf17eaee7b596e3c334",
+    "weighting": "Six directed transitions equally within participant; twelve participants equally in cohort",
+    "uncertainty": "10000 participant bootstrap samples; numpy default_rng seed 42"
+  }
+}

@@ -24,6 +24,50 @@ CAT = [
     ("history-duration", "EEG history duration", "Matched 256, 512 and 1,024 ms EEG histories."),
     ("movement-targets", "Movement targets", "Wrist position compared with signed velocity."),
 ]
+# Header navigation points at public documents, not local workspace paths.
+RESOURCES = [
+    ("Registry and roadmap", "Completed, active and planned experiments, priorities and findings.",
+     "https://docs.google.com/spreadsheets/d/1Q2nJqr66ftuz7CP9dMiYRdE2RGwavmGbMGDkOS7yiWg/edit"),
+    ("Slide decks", "Meeting presentations grouped by the experiments they report.", GITHUB + "presentations/README.md"),
+    ("Project ideas", "Research questions, proposed extensions and discussion context.", GITHUB + "documentation/PROJECT_IDEAS.md"),
+    ("Methods", "Protocols, data definitions, split rules and reproducibility guidance.", GITHUB + "documentation/README.md"),
+    ("Dataset paper", "The WAY-EEG-GAL dataset paper: participants, task, conditions and event markers.",
+     "https://doi.org/10.1038/sdata.2014.47"),
+    ("GitHub", "Code, setup instructions, saved evidence and change history.",
+     "https://github.com/neurocontrol-lab/eeg-kinematics-decoding"),
+]
+HOMEPAGE_EVIDENCE = {
+    "dataset-audits": ("outputs/condition-audit-20261014T115618Z/RESULTS.md", None,
+                       "outputs/condition-audit-20261014T115618Z/results.json"),
+    "continuous-decoding": ("outputs/pipeline-v2-corrected-baseline-p1-gpu-20260929T173627Z/RESULTS.md",
+                            "documentation/methods/PIPELINE_V2_CORRECTED_BASELINE.md",
+                            "outputs/pipeline-v2-corrected-baseline-p1-gpu-20260929T173627Z/results.json"),
+    "model-comparison": ("outputs/timing-decoder-preferences-p1-p12-20261111T113206Z/RESULTS.md",
+                         "documentation/methods/T1_DECODER_GAP_PREFERENCES.md",
+                         "outputs/timing-decoder-preferences-p1-p12-20261111T113206Z/heldout/population_summary.json"),
+    "participant-transfer": ("outputs/frozen-p1-cross-participant-gpu-20260930T125956Z/RESULTS.md",
+                             "documentation/methods/FROZEN_P1_TRANSFER.md",
+                             "outputs/frozen-p1-cross-participant-gpu-20260930T125956Z/participant_metrics.csv"),
+    "movement-stages": ("outputs/c5-stage-speed-bins-20261126/RESULTS.md",
+                        "outputs/c5-stage-speed-bins-20261126/PROTOCOL.md",
+                        "outputs/c5-stage-speed-bins-20261126/comparison_scores.csv"),
+    "condition-decoding": ("outputs/c10-stage-weight-full-stage-20261114/RESULTS.md",
+                          "outputs/c10-stage-weight-full-stage-20261114/PROTOCOL.md",
+                          "outputs/c10-stage-weight-full-stage-20261114/summary.json"),
+    "inference-latency": ("outputs/inference-benchmark-p1-20261014/RESULTS.md", None,
+                          "outputs/inference-benchmark-p1-20261014/gpu_results.json"),
+    "timing-alignment": ("outputs/timing-decoder-preferences-p1-p12-20261111T113206Z/RESULTS.md",
+                         "documentation/methods/T1_DECODER_GAP_PREFERENCES.md",
+                         "outputs/timing-decoder-preferences-p1-p12-20261111T113206Z/validation_scores.csv"),
+    "history-duration": ("outputs/history-duration-p1-p12-gpu-20261028T132600Z/RESULTS.md",
+                         "documentation/methods/HISTORY_DURATION.md",
+                         "outputs/history-duration-p1-p12-gpu-20261028T132600Z/group_summary.json"),
+    "movement-targets": ("outputs/position-velocity-p1-p12-20261110T171409Z/RESULTS.md",
+                        "documentation/methods/POSITION_VELOCITY.md",
+                        "outputs/position-velocity-p1-p12-20261110T171409Z/population_summary.json"),
+}
+
+
 NAMES = {
     "training_mean": "Training mean", "training_majority": "Training majority", "cnn": "CNN",
     "cnn_elu": "CNN + ELU", "cnn_bilstm": "CNN–BiLSTM", "eegnet_regression": "EEGNet",
@@ -298,9 +342,18 @@ def condition_studies(crop, full, data, rows, view, study, source):
     controls = ("Previous weight", "Schedule lookup")
     probability_fields = ("p165", "p330", "p660")
     accuracy_rows, margin_rows = [], []
+    probabilities = {}
     individuals = {}
 
     for representation, run in representations:
+        probability_summary = data(run, "report_probability_summary.json")
+        if probability_summary["verification"]["status"] != "passed":
+            raise ValueError("Weight probability summaries require verification.")
+        for row in probability_summary["rows"]:
+            key = (representation, label(row["model"]), row["stage"], row["participant"])
+            if key in probabilities:
+                raise ValueError(f"Duplicate switch probability summary: {key}")
+            probabilities[key] = row
         for row in data(run, "report_participant_summary.json"):
             key = (representation, row["participant"], row["model"], row["stage"], row["group"])
             if key in individuals:
@@ -343,12 +396,9 @@ def condition_studies(crop, full, data, rows, view, study, source):
         view("Balanced accuracy", ["EEG input","Model","Stage","Trial group","Participant","Balanced accuracy (%)","95% lower","95% upper","Trials"],
              accuracy_rows, [0,4,1,2,3], default_chart(2,5,1,6,7,context_only=controls), 100/3,
              scope, stages, initial={**chosen, "Trial group":"Switch"}, selectors=(0,4,3)),
-        view("Switch preference", ["EEG input","Model","Stage","Participant","Current minus previous (pp)","95% lower","95% upper","Trials"],
-             margin_rows, [0,3,1,2], default_chart(2,4,1,5,6,context_only=controls), 0,
-             scope, stages, initial=chosen, selectors=(0,3)),
     ], limits="Post-contact results may reflect movement, sensory feedback or artifacts. The schedule lookup uses the shared trial sequence.", terms=definitions)
 
-    comparison_rows = []
+    comparison_rows, preference_changes = [], []
     for model, by_stage in data(full, "paired_comparison.json")["comparisons"].items():
         for stage, by_group in by_stage.items():
             for group, result in by_group.items():
@@ -366,6 +416,17 @@ def condition_studies(crop, full, data, rows, view, study, source):
                     comparison_rows.append((*prefix, participant, point, None, None))
                 if not isclose(mean(effects), 100 * metric[0], abs_tol=1e-9):
                     raise ValueError(f"Participant changes do not reproduce the cohort: {model}, {stage}, {group}")
+                if group == "Switch":
+                    preference_delta = result["switch_preference"]["delta"]
+                    preference_changes.append((*prefix[:2], cohort, *(100 * x for x in preference_delta)))
+                    effects = []
+                    for participant in (f"P{i}" for i in range(1, 13)):
+                        point = (individuals["Full stage", participant, new_model, stage, group][1]
+                                 - individuals[ref_rep, participant, ref_model, stage, group][1])
+                        effects.append(point)
+                        preference_changes.append((*prefix[:2], participant, point, None, None))
+                    if not isclose(mean(effects), 100 * preference_delta[0], abs_tol=1e-9):
+                        raise ValueError(f"Participant preference changes do not reproduce the cohort: {model}, {stage}")
     second = study("C_10 · Paired changes in accuracy",
         "Positive changes favour the full-stage EEG representation or the combined EEG and duration model.",
         [*references, source(full, "full_stage_comparison.png", "Download the paired-comparison figure (PNG)")],
@@ -374,7 +435,51 @@ def condition_studies(crop, full, data, rows, view, study, source):
         initial={"Participant":cohort, "Trial group":"Switch"}, selectors=(3,2))],
         terms=(("Paired change", "For each participant, subtract accuracy with the 64 ms crop from accuracy with the full stage on the same trials. The EEG + duration comparison subtracts accuracy with duration alone."),
                ("Percentage points (pp)", "An increase from 40% to 55% is a gain of 15 percentage points.")))
-    return [first, second]
+    probability_rows = []
+    for row in margin_rows:
+        saved = probabilities[tuple(row[:4])]
+        values = [100 * value if value is not None else None
+                  for key in ("current", "previous", "remaining") for value in saved[key]]
+        if saved["trials"] != row[-1] or not isclose(values[0] - values[3], row[4], abs_tol=1e-9):
+            raise ValueError(f"Switch probabilities do not reproduce preference: {row[:4]}")
+        probability_rows.append((*row[:-1], *values, row[-1]))
+    preference = study("C_10 · Previous-weight preference comparison",
+        "On the 275 switch trials, does the decoder favour the current weight or the previous trial’s weight?",
+        [*references, source(full, "paired_comparison.json", "Paired preference comparisons"),
+         source(full, "report_probability_summary.json", "Full-stage probability summaries"),
+         source(crop, "report_probability_summary.json", "64 ms probability summaries")], [
+        view("Current versus previous weight", ["EEG input","Model","Stage","Participant","Current minus previous (pp)","95% lower","95% upper",
+              "Current weight probability (%)","Current 95% lower","Current 95% upper",
+              "Previous weight probability (%)","Previous 95% lower","Previous 95% upper",
+              "Remaining weight probability (%)","Remaining 95% lower","Remaining 95% upper","Trials"],
+             probability_rows, [0,3,1,2], default_chart(2,4,1,5,6,context_only=controls), 0,
+             "Use Chart metric to select current, previous or remaining-weight probability, or their current-minus-previous difference. "
+             "For the difference, positive favours current and negative favours previous; zero means equal probability for those two weights. "
+             "Probability charts use a 33.3% uniform reference. " + scope,
+             stages, initial=chosen, selectors=(0,3),
+             metrics=((4,0,5,6), (7,100/3,8,9), (10,100/3,11,12), (13,100/3,14,15))),
+        view("Paired changes in preference", ["Model or comparison","Stage","Participant","Preference change (pp)","95% lower","95% upper"],
+             preference_changes, [2,0,1], default_chart(1,3,0,4,5), 0,
+             "Subtract the 64 ms crop preference from full-stage preference on the same switch trials. "
+             "For EEG + duration, subtract duration-only preference instead. A positive change shifts the "
+             "decoder towards the current weight; it does not necessarily make the absolute preference positive. " + scope,
+             stages, initial={"Participant":cohort}, selectors=(2,)),
+        ], limits="Probability preference measures decoder output. It does not establish what the participant expected. "
+                  "Pre-contact EEG intervals include zero for all four models; post-contact results may reflect movement or sensory feedback. "
+                  "The intervals are exploratory and the shared trial schedule limits interpretation.",
+        terms=(definitions[0], definitions[1],
+               ("Preference score", "P(current weight) minus P(previous weight), in percentage points, on switch trials only. "
+                "Positive values favour the current weight; negative values favour the previous weight. "
+                "For example, 25% current minus 60% previous gives −35 pp. Repeat trials cannot distinguish the two labels."),
+               ("Remaining weight", "The third weight that is neither current nor previous on a switch trial. "
+                "For a 165 g to 330 g switch, it is 660 g. The three displayed probabilities sum to 100%; "
+                "their separate confidence bounds need not sum to 100%."),
+               ("Cohort and intervals", "Each of the six directed weight transitions receives equal weight within each participant, "
+                "then P1–P12 receive equal weight. Cohort 95% intervals resample participants. Individual rows are point estimates."),
+               ("Rule controls", "Previous weight always predicts the previous label, giving −100 pp on switches. "
+                "The schedule lookup predicts the current label from the shared sequence, giving +100 pp. "
+                "These controls are available in the Model filter.")))
+    return [first, preference, second]
 
 
 STAGE_ORDER = ("Preparation", "Reach", "Preload", "Loading", "Lift/hold", "Lowering", "Release", "Return")
@@ -695,7 +800,15 @@ def main():
     output = args.output or args.source / "outputs" / "reports"
     output.mkdir(parents=True,exist_ok=True)
     template = Path(__file__).with_name("web_report.html").read_text(encoding="utf-8")
-    categories = [dict(slug=slug,title=title,summary=summary) for slug,title,summary in CAT]
+    categories = []
+    for slug, title, summary in CAT:
+        links = []
+        for caption, target in zip(("Detailed findings", "Protocol", "Results data"), HOMEPAGE_EVIDENCE[slug]):
+            if target is not None:
+                if not (args.source / target).is_file():
+                    raise ValueError(f"Missing homepage link target: {target}")
+                links.append((caption, GITHUB + target))
+        categories.append(dict(slug=slug,title=title,summary=summary,links=links))
     def emit(path, text, payload):
         encoded = json.dumps(payload,ensure_ascii=False,allow_nan=False,separators=(",",":")).replace("<",r"\u003c")
         path.parent.mkdir(parents=True,exist_ok=True)
@@ -703,8 +816,8 @@ def main():
         path.write_text(rendered,encoding="utf-8")
     reports = build_data(args.source)
     for cat, studies in zip(categories,reports):
-        emit(output / cat["slug"] / "index.html",cat["title"],dict(categories=categories,category=cat,studies=studies))
-    emit(output / "index.html","EEG-to-Kinematics · Interactive results",dict(categories=categories))
+        emit(output / cat["slug"] / "index.html",cat["title"],dict(categories=categories,category=cat,studies=studies,resources=RESOURCES))
+    emit(output / "index.html","EEG-to-Kinematics · Interactive results",dict(categories=categories,resources=RESOURCES))
     print(f"Generated {len(categories)} family reports and one index in {output}")
 
 

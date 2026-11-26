@@ -8,12 +8,12 @@
 :root{color-scheme:light;--ink:#152d40;--muted:#486275;--accent:#126c74;--line:#d9e3e9;--paper:#fff;--bg:#f1f5f6}
 *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",Arial,sans-serif} a{color:var(--accent);text-underline-offset:3px}
 header{background:#142f42;color:white;padding:38px 0 47px} header a{color:#b2e3e5} .wrap{width:min(1130px,calc(100% - 40px));margin:auto}
-header nav{display:flex;gap:24px;flex-wrap:wrap} h1{font-size:clamp(35px,5.1vw,60px);line-height:1.06;letter-spacing:-.035em;margin:24px 0 12px}
+header nav{display:flex;gap:8px 24px;flex-wrap:wrap;font-size:14px;margin-top:24px} h1{font-size:clamp(35px,5.1vw,60px);line-height:1.06;letter-spacing:-.035em;margin:24px 0 12px}
 header p{max-width:780px;color:#d8e5ed;margin:0;font-size:1.08em}
 main{padding:32px 0 55px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(305px,100%),1fr));gap:16px}
 .card,article{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:22px}
 .card{text-decoration:none;color:var(--ink);display:block}.card:hover,.card:focus-visible{border-color:var(--accent);box-shadow:0 3px 12px #134e6020}
-.card h2{margin:0 0 5px;font-size:21px}.card p,article p{margin:0 0 12px;color:var(--muted)}.card p{margin:0}
+.card h2,.card h3{margin:0 0 5px;font-size:21px}.card h3 a{color:inherit}.homepage-section{margin-bottom:30px}.homepage-section>h2{margin-bottom:12px}.card .sources{font-size:13px}.card p,article p{margin:0 0 12px;color:var(--muted)}.card p{margin:0}
 article{margin-bottom:20px}h2{font-size:25px;line-height:1.2;margin:0 0 7px}h3{margin:17px 0 8px;font-size:17px}
 .study-select{max-width:100%;width:400px;margin-bottom:18px}.controls{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:15px 0}
 label{font-size:13px;display:grid;gap:4px;font-weight:600} select,button{font:inherit;font-size:14px;color:var(--ink);background:#fff;border:1px solid #aabecb;border-radius:6px;padding:7px 10px;max-width:100%}
@@ -39,9 +39,9 @@ article .table-note{margin:12px 0 8px;padding:9px 12px;border-left:3px solid #9b
 </head>
 <body>
 <header><div class="wrap">
-<nav id="nav" aria-label="Report navigation"></nav>
 <h1 id="heading">EEG-to-Kinematics</h1>
 <p id="intro"></p>
+<nav id="nav" aria-label="Report navigation"></nav>
 </div></header>
 <main class="wrap" id="content"><noscript>Enable JavaScript to explore the saved report data.</noscript></main>
 <script id="report-data" type="application/json"><!--DATA--></script>
@@ -302,15 +302,22 @@ function explore(parent, views) {
   show();
 }
 if(data.category) link("All experiment reports",reportLink(""),nav);
-link("Experiment registry","https://docs.google.com/spreadsheets/d/1Q2nJqr66ftuz7CP9dMiYRdE2RGwavmGbMGDkOS7yiWg/edit",nav);
+for(const [title,description,href] of data.resources){
+  link(title,href,nav).title=description;
+}
 if(!data.category){
   document.querySelector("#heading").textContent="EEG-to-Kinematics results";
   document.querySelector("#intro").textContent="Browse saved results for the ten experiment families. Filter participant, model and stage results, and open the detailed reports from each page.";
-  const grid=element("div",null,main,{class:"grid"});
+  const reports=element("section",null,main,{class:"homepage-section","aria-labelledby":"families-heading"});
+  element("h2","Experiment reports",reports,{id:"families-heading"});
+  element("p","Each family can contain several analyses. The shortcuts below open selected findings, their protocol where available, and aggregate results; open a report for all analyses.",reports,{class:"chart-note"});
+  const grid=element("div",null,reports,{class:"grid"});
   for(const cat of data.categories){
-    const card=element("a",null,grid,{class:"card",href:reportLink(cat.slug)});
-    element("h2",cat.title,card);
+    const card=element("div",null,grid,{class:"card"});
+    link(cat.title,reportLink(cat.slug),element("h3",null,card));
     element("p",cat.summary,card);
+    const sources=element("div",null,card,{class:"sources"});
+    for(const [title,href] of cat.links)link(title,href,sources);
   }
 }else{
   document.querySelector("#heading").textContent=data.category.title;
