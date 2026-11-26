@@ -137,6 +137,9 @@ def build_data(root):
     c5_models = "c5-stage-specific-models-20261114"
     if (outputs / c5_models / "summary.json").is_file():
         stages[0:0] = stage_model_reports(c5_models, ridge_reference, data, rows, view, study, source)
+    motion = "c5-stage-speed-bins-20261126"
+    if (outputs / motion / "independent_verification.json").is_file():
+        stages.insert(1, stage_motion_report(motion, data, rows, view, study, source))
     elif ridge_reference:
         caption, path = source(c5, caption="C_5 ridge results")
         stages[0]["sources"].insert(0, (caption, GITHUB + "outputs/" + path))
@@ -506,6 +509,41 @@ def stage_specialist_views(run, ridge_run, data, rows, view, participant, balanc
     ]
 
 
+def stage_comparison_rows(participant, balanced_scores):
+    scopes = {"Specialist": "Specialist", "Pooled": "Full pooled", "Stage mean": "Training-stage mean"}
+    architectures = ("ridge", "cnn_elu", "eegnet_regression", "cnn_bilstm")
+    comparison = []
+    for (person, scope, architecture), scores in balanced_scores.items():
+        if scope == "Specialist":
+            for reference, name in scopes.items():
+                ref_arch = "mean" if reference == "Stage mean" else architecture
+                values = balanced_scores[person, reference, ref_arch]
+                comparison.append((person, "All common stages", label(architecture), name, *values,
+                                   12 if person == "Cohort" else 1))
+
+    diagonal = {(r["participant"], r["test_stage"], r["architecture"], r["scope"]): r
+                for r in participant if r["policy"] == "Pure stage" and
+                (r["scope"] == "Pooled" or r["train_stage"] == r["test_stage"])}
+    for stage in STAGE_ORDER:
+        support = [{p for p, s, arch, scope in diagonal if s == stage and arch == model and scope == "Specialist"}
+                   for model in architectures]
+        shared = set.intersection(*support)
+        if not shared:
+            continue
+        for model in architectures:
+            for reference, name in scopes.items():
+                ref_arch = "mean" if reference == "Stage mean" else model
+                group = []
+                for person in sorted(shared):
+                    values = stage_scores(diagonal[person, stage, ref_arch, reference])
+                    comparison.append((person, stage, label(model), name, *values, 1))
+                    group.append(values)
+                means = tuple(mean(defined) if (defined := [x for x in column if x is not None]) else None
+                              for column in zip(*group))
+                comparison.append(("Cohort", stage, label(model), name, *means, len(shared)))
+    return comparison
+
+
 def stage_model_reports(run, ridge_run, data, rows, view, study, source):
     result = data(run, "summary.json")
     if result["status"] != "verified":
@@ -526,19 +564,15 @@ def stage_model_reports(run, ridge_run, data, rows, view, study, source):
             raise ValueError(f"C_5 balanced stage coverage differs for {key}.")
         balanced_scores[key] = tuple(mean(column) if None not in column else None for column in zip(*scores))
 
-    comparisons = []
-    scope_labels = {"Specialist": "Specialist", "Pooled": "Full pooled", "Stage mean": "Training-stage mean"}
-    for person, scope, architecture in balanced_scores:
-        if scope == "Specialist":
-            for compared_scope, fit in scope_labels.items():
-                compared_arch = "mean" if compared_scope == "Stage mean" else architecture
-                comparisons.append((person, label(architecture), fit, balanced_scores[person, compared_scope, compared_arch][0]))
-
-    summary = view("Held-out MSE comparison", ["Participant", "Decoder", "Fit", "Held-out MSE"],
-                   comparisons, [0, 1], default_chart(1, 3, 2, connect=False),
-                   description=f"Compare the specialist, the same decoder trained across stages, and the training-stage mean "
-                               f"on identical held-out targets. The balanced comparison uses pure-stage windows in {stages}.",
-                   initial={"Participant": "Cohort"}, selectors=(0,))
+    comparisons = stage_comparison_rows(participant, balanced_scores)
+    summary = view("Held-out MSE comparison",
+                   ["Participant", "Stage", "Decoder", "Fit", *STAGE_METRICS, "Participants"],
+                   comparisons, [0, 1, 2], default_chart(2, 4, 3, connect=False),
+                   description="Compare the specialist, full pooled decoder and training-stage mean on the same targets "
+                               "within the selected stage. Pure-stage windows use a 256 ms EEG history and 2 ms lead. "
+                               "Cohort comparisons use shared participant support across the four architectures. "
+                               "All common stages gives the original balanced summary.",
+                   initial={"Participant": "Cohort", "Stage": "Reach"}, selectors=(0, 1), table_note=STAGE_R2_NOTE)
     studies = []
     for scope, title, baseline in (("Specialist", "Stage-specific decoders", "Stage mean"),
                                    ("Pooled", "Full pooled decoders", "Pooled mean"),
@@ -582,6 +616,70 @@ def stage_model_reports(run, ridge_run, data, rows, view, study, source):
         }
         studies.append(study(f"C_5 · {title}", descriptions[scope], links, views, terms=terms))
     return studies
+
+
+def stage_motion_report(run, data, rows, view, study, source):
+    if data(run, "summary.json")["status"] != "verified" or data(run, "independent_verification.json")["status"] != "passed":
+        raise ValueError("C_5 stage/speed results require independent verification.")
+    records, means = [], []
+    for row in rows(run, "comparison_scores.csv"):
+        prefix = (row["participant"], row["stage"], row["speed_bin"])
+        counts = tuple(int(row[k]) for k in ("participants", "train_windows", "train_trials", "test_windows", "test_trials"))
+        scores = tuple(float(row[k]) if row[k] != "" else None for k in ("mse", "r2", "r2_x", "r2_y", "r2_z"))
+        if row["scope"] in ("Specialist", "Pooled"):
+            fit = "Specialist" if row["scope"] == "Specialist" else "Full pooled"
+            records.append((*prefix, label(row["architecture"]), fit, scores[0], counts[0], *scores[1:], *counts[1:]))
+        elif row["scope"] == "Stage/bin training mean":
+            for model in ("ridge", "cnn_elu", "eegnet_regression", "cnn_bilstm"):
+                records.append((*prefix, label(model), "Stage/bin training mean", scores[0], counts[0], *scores[1:], *counts[1:]))
+        if row["architecture"] == "mean":
+            means.append((*prefix, row["scope"], scores[0], counts[0], *scores[1:], *counts[1:]))
+    headers = ["Participant", "Stage", "Speed bin", "Decoder", "Fit", "MSE", "Participants", *STAGE_METRICS[1:],
+               "Training windows in stage/bin", "Training trials in stage/bin", "Test windows", "Test trials"]
+    initial = {"Participant": "Cohort", "Stage": "Reach", "Decoder": "Ridge", "Speed bin": "Fast"}
+    motion_note = ("How to read stage/bin R².",
+                   STAGE_R2_NOTE[1].replace("stage, and axis", "stage, speed bin, and axis")
+                                   .replace("within a stage.", "within a stage and speed bin."))
+    views = [
+        view("Speed bins within a stage", headers, records, [0, 1, 3, 2, 4], default_chart(2, 5, 4, connect=False),
+             description="Compare fresh specialist and pooled fits with a mean trained in each stage/bin. "
+                         "Each cohort cell uses the same participants and test targets across all architectures. "
+                         "Participant support can differ between bins; counts appear beside MSE.",
+             order=("Slow", "Middle", "Fast"), initial={k:v for k,v in initial.items() if k != "Speed bin"},
+             selectors=(0, 1, 3), table_note=motion_note),
+        view("Models within a speed bin", headers, records, [0, 1, 2, 3, 4], default_chart(3, 5, 4, connect=False),
+             initial={k:v for k,v in initial.items() if k != "Decoder"}, selectors=(0, 1, 2), table_note=motion_note),
+        view("Mean baseline controls",
+             ["Participant", "Stage", "Speed bin", "Baseline", "MSE", "Participants", *STAGE_METRICS[1:], *headers[11:]],
+             means, [0, 1, 2, 3], default_chart(2, 4, 3, connect=False), order=("Slow", "Middle", "Fast"),
+             initial={k:v for k,v in initial.items() if k != "Speed bin"}, selectors=(0, 1), table_note=motion_note),
+    ]
+    coverage = [(r["participant"], r["stage"], r["speed_bin"], r["supported"],
+                 *(int(r[k]) for k in ("train_windows", "train_trials", "test_windows", "test_trials")),
+                 float(r["cutoff_slow"]), float(r["cutoff_fast"])) for r in rows(run, "coverage.csv")]
+    views.append(view("Speed-bin coverage", ["Participant", "Stage", "Speed bin", "Supported",
+                      "Training windows", "Training trials", "Test windows", "Test trials",
+                      "Slow/middle cutoff (units/s)", "Middle/fast cutoff (units/s)"], coverage, [0, 1, 2, 3],
+                      initial={"Stage": "Reach"}, selectors=(1,),
+                      description="A scored cell requires a fitted specialist, a training sample for its conditional mean, "
+                                  "and at least five held-out trials. All candidate cells are listed, including sparse bins."))
+    return study("C_5 · Stage and speed-bin comparisons",
+        "Compare specialist, pooled and training-mean predictions within each movement stage and observed-speed bin.",
+        [source(run), source(run, "PROTOCOL.md", "Protocol"), source(run, "independent_verification.json", "Verification")],
+        views,
+        limits="These are fresh seeded fits. Archived-score differences are recorded in the detailed report. "
+               "Observed speed and event stages define retrospective evaluation groups.",
+        terms=(
+            ("Three speed bins", "Slow, Middle and Fast use each participant’s training-speed tertiles. "
+             "The same boundaries apply across stages and to held-out samples. Slow describes relative speed. "
+             "A stage can occupy only one or two bins; the coverage view shows sparse or unavailable cells."),
+            ("Speed estimate", "The norm of observed X/Y/Z wrist velocity in reduced-coordinate units per second, smoothed separately within each recording series "
+             "with the existing 41-sample cubic derivative. The centered estimate uses 40 ms of future kinematics."),
+            ("Stage/bin training mean", "A separate constant X/Y/Z position mean fitted from training windows in the same stage and speed bin."),
+            ("Mean controls", "Stage training mean averages training windows in that stage. Pooled/bin training mean averages training windows in that speed bin across stages."),
+            ("Weights and support", "Windows share each trial’s weight. Trials and then participants are weighted equally within each stage/bin. "
+             "Participant and trial counts are shown beside every score."),
+        ))
 
 
 def default_chart(category,value,series=None,low=None,high=None,context_only=(),connect=True):

@@ -1,0 +1,44 @@
+[
+  {
+    "series": 1,
+    "clock_trials": 34,
+    "invalid_event_trials": []
+  },
+  {
+    "series": 2,
+    "clock_trials": 34,
+    "invalid_event_trials": []
+  },
+  {
+    "series": 3,
+    "clock_trials": 28,
+    "invalid_event_trials": []
+  },
+  {
+    "series": 4,
+    "clock_trials": 34,
+    "invalid_event_trials": []
+  },
+  {
+    "series": 5,
+    "clock_trials": 28,
+    "invalid_event_trials": [
+      27
+    ]
+  },
+  {
+    "series": 6,
+    "clock_trials": 34,
+    "invalid_event_trials": []
+  },
+  {
+    "series": 8,
+    "clock_trials": 34,
+    "invalid_event_trials": []
+  },
+  {
+    "series": 9,
+    "clock_trials": 34,
+    "invalid_event_trials": []
+  }
+]

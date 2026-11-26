@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "participants": 12,
+  "saved_prediction_score_checks": 1804,
+  "published_rows": 2002,
+  "speed_cutoffs": "training-only participant tertiles",
+  "archived_score_comparison": "archived_score_comparison.csv"
+}

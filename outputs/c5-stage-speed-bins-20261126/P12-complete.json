@@ -1,0 +1,9 @@
+{
+  "participant": "P12",
+  "status": "passed",
+  "fits": 32,
+  "scores": 187,
+  "replay_checks": 224,
+  "cutoff_slow": 0.05517791832486788,
+  "cutoff_fast": 0.3271588285764058
+}

@@ -25,3 +25,21 @@ Saved results:
 ## R6: movement dynamics and error
 
 [Protocol](../../documentation/methods/ERROR_DYNAMICS.md) · [Commands and results](error_dynamics/README.md)
+
+## C_5 stage and speed-bin comparisons
+
+[Stage/pooled architecture results](../../outputs/c5-stage-specific-models-20261114/RESULTS.md) ·
+[Stage and speed-bin results](../../outputs/c5-stage-speed-bins-20261126/RESULTS.md) ·
+[Speed-bin protocol](../../outputs/c5-stage-speed-bins-20261126/PROTOCOL.md)
+
+The interactive report provides a stage selector for the archived comparisons and three training-defined speed bins for fresh fits across P1–P12. Compare specialists, pooled decoders and a separate training mean in each stage/bin. Coverage and participant counts accompany the scores.
+
+Run from the repository root with the existing TensorFlow GPU environment for fitting:
+
+```bash
+python experiments/04_stage_decoding/motion_comparison/run_motion_comparison.py outputs/c5-stage-speed-new-run
+python experiments/04_stage_decoding/motion_comparison/summarize.py outputs/c5-stage-speed-new-run
+python experiments/04_stage_decoding/motion_comparison/verify.py outputs/c5-stage-speed-new-run
+```
+
+Saved predictions and CNN weights support checkpoint resume and further analysis. The web-report generator reads the verified run under outputs/c5-stage-speed-bins-20261126.

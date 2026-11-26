@@ -1,0 +1,9 @@
+{
+  "participant": "P5",
+  "status": "passed",
+  "fits": 32,
+  "scores": 154,
+  "replay_checks": 224,
+  "cutoff_slow": 0.051083000997702264,
+  "cutoff_fast": 0.34119860331217444
+}
