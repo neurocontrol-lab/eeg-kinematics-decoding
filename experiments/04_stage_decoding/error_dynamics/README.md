@@ -1,6 +1,6 @@
 # Movement dynamics and saved-decoder error
 
-**Interactive results:** [Open the movement-stage report online](https://htmlpreview.github.io/?https://github.com/neurocontrol-lab/eeg-kinematics-decoding/blob/main/outputs/reports/movement-stages/index.html) · [Open locally](../../../outputs/reports/movement-stages/index.html)
+**Interactive results:** [Open the decoder-error report online](https://htmlpreview.github.io/?https://github.com/neurocontrol-lab/eeg-kinematics-decoding/blob/main/outputs/reports/decoder-error-dynamics/index.html) · [Open locally](../../../outputs/reports/decoder-error-dynamics/index.html)
 
 R_6 asks whether observed position, event stages and movement dynamics
 explain the errors of the six existing P1 decoders. It reuses their predictions;
@@ -33,3 +33,14 @@ The render operation records its own source and receipt separately from the
 original execution snapshots. A completed result remains a retrospective,
 exploratory two-series P1 analysis. Any new classifier, decoder or partitioning
 study needs its own protocol.
+
+## Population aligned traces and correlations
+
+[Aligned-trace results](../../../outputs/r6-aligned-dynamics-population-20261127/RESULTS.md) ·
+[Protocol](../../../documentation/methods/R6_ALIGNED_TRACES.md)
+
+The interactive report adds original trial blocks, condition/series/participant/cohort
+averages, and cross-axis dynamics/error correlation heatmaps for P1–P12. It reuses
+verified ridge, CNN + ELU, EEGNet and CNN–BiLSTM predictions without decoder fitting. Correlations use
+original trial samples, and averages show stage-relative time. Weight/history
+filters are available; the evaluated series have fixed sandpaper.

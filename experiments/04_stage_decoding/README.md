@@ -1,6 +1,6 @@
 # Stage decoding
 
-**Interactive results:** [Open online](https://htmlpreview.github.io/?https://github.com/neurocontrol-lab/eeg-kinematics-decoding/blob/main/outputs/reports/movement-stages/index.html) · [Open locally](../../outputs/reports/movement-stages/index.html)
+**Interactive results:** [Stage-specific decoding](https://htmlpreview.github.io/?https://github.com/neurocontrol-lab/eeg-kinematics-decoding/blob/main/outputs/reports/stage-decoding/index.html) · [Decoder error dynamics](https://htmlpreview.github.io/?https://github.com/neurocontrol-lab/eeg-kinematics-decoding/blob/main/outputs/reports/decoder-error-dynamics/index.html)
 
 Describe existing decoder errors by movement stage and timing, then assess the need for stage-specific training.
 

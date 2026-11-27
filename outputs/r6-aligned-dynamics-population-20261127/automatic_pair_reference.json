@@ -1,0 +1,120 @@
+{
+  "status": "independent_reference",
+  "selection": "largest absolute mean within-trial Spearman rho; current observed signal, error representation and filters",
+  "scopes": {
+    "Cohort Ridge": {
+      "Position": {
+        "best": {
+          "component": "Z",
+          "error_component": "Z",
+          "rho": 0.6827966872214192,
+          "trials": 804,
+          "participants": 12,
+          "targets": 36811
+        },
+        "candidates": 16
+      },
+      "Velocity": {
+        "best": {
+          "component": "Magnitude",
+          "error_component": "Z",
+          "rho": -0.31491928129863384,
+          "trials": 804,
+          "participants": 12,
+          "targets": 36811
+        },
+        "candidates": 16
+      },
+      "Acceleration": {
+        "best": {
+          "component": "Magnitude",
+          "error_component": "Z",
+          "rho": -0.29478212888253436,
+          "trials": 804,
+          "participants": 12,
+          "targets": 36811
+        },
+        "candidates": 16
+      },
+      "Jerk": {
+        "best": {
+          "component": "Magnitude",
+          "error_component": "Z",
+          "rho": -0.23950372135414547,
+          "trials": 804,
+          "participants": 12,
+          "targets": 36811
+        },
+        "candidates": 16
+      },
+      "Curvature": {
+        "best": {
+          "component": "Scalar",
+          "error_component": "Euclidean",
+          "rho": 0.20343723932976,
+          "trials": 804,
+          "participants": 12,
+          "targets": 31492
+        },
+        "candidates": 4
+      }
+    },
+    "Single CNN": {
+      "Position": {
+        "best": {
+          "component": "Magnitude",
+          "error_component": "Euclidean",
+          "rho": -0.48681474997264473,
+          "trials": 1,
+          "participants": 1,
+          "targets": 38
+        },
+        "candidates": 16
+      },
+      "Velocity": {
+        "best": {
+          "component": "X",
+          "error_component": "X",
+          "rho": 0.3765911660648502,
+          "trials": 1,
+          "participants": 1,
+          "targets": 38
+        },
+        "candidates": 16
+      },
+      "Acceleration": {
+        "best": {
+          "component": "X",
+          "error_component": "Euclidean",
+          "rho": -0.4552285078600868,
+          "trials": 1,
+          "participants": 1,
+          "targets": 38
+        },
+        "candidates": 16
+      },
+      "Jerk": {
+        "best": {
+          "component": "Z",
+          "error_component": "Z",
+          "rho": -0.2976620345041398,
+          "trials": 1,
+          "participants": 1,
+          "targets": 38
+        },
+        "candidates": 16
+      },
+      "Curvature": {
+        "best": {
+          "component": "Scalar",
+          "error_component": "X",
+          "rho": 0.25155971479500894,
+          "trials": 1,
+          "participants": 1,
+          "targets": 33
+        },
+        "candidates": 4
+      }
+    }
+  }
+}

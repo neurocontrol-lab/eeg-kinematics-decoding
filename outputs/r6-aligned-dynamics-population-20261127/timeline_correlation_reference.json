@@ -1,0 +1,84 @@
+{
+  "status": "independent_reference",
+  "method": "Whole-trial Spearman; seeds then trials, series, participants equally",
+  "cases": {
+    "Position": {
+      "rho": 0.30011945912945603,
+      "trials": 804,
+      "participants": 12,
+      "targets": 36811
+    },
+    "Velocity": {
+      "rho": 0.015434186151782497,
+      "trials": 804,
+      "participants": 12,
+      "targets": 36811
+    },
+    "Acceleration": {
+      "rho": -0.13887967353130307,
+      "trials": 804,
+      "participants": 12,
+      "targets": 36811
+    },
+    "Jerk": {
+      "rho": -0.021660952715820816,
+      "trials": 804,
+      "participants": 12,
+      "targets": 36811
+    },
+    "Curvature": {
+      "rho": 0.1722583045281322,
+      "trials": 804,
+      "participants": 12,
+      "targets": 31492
+    },
+    "Velocity Z vs error Y": {
+      "rho": -0.0799468965727268,
+      "trials": 804,
+      "participants": 12,
+      "targets": 36811
+    },
+    "Velocity magnitude vs Euclidean": {
+      "rho": -0.19289516391242065,
+      "trials": 804,
+      "participants": 12,
+      "targets": 36811
+    },
+    "Predicted position X": {
+      "rho": -0.37265499977175676,
+      "trials": 804,
+      "participants": 12,
+      "targets": 36811
+    },
+    "Signed velocity X": {
+      "rho": -0.05619590133715396,
+      "trials": 804,
+      "participants": 12,
+      "targets": 36811
+    },
+    "Single CNN": {
+      "rho": 0.3765911660648502,
+      "trials": 1,
+      "participants": 1,
+      "targets": 38
+    },
+    "Cohort CNN": {
+      "rho": 0.00787440488806627,
+      "trials": 804,
+      "participants": 12,
+      "targets": 36811
+    },
+    "Cohort EEGNet": {
+      "rho": -0.003263835239380496,
+      "trials": 804,
+      "participants": 12,
+      "targets": 36811
+    },
+    "Cohort CNN\u2013BiLSTM": {
+      "rho": 0.000462634906426686,
+      "trials": 804,
+      "participants": 12,
+      "targets": 36811
+    }
+  }
+}

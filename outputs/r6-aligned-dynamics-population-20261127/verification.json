@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "participants": 12,
+  "series": 24,
+  "trials": 804,
+  "targets": 36811,
+  "seed_prediction_arrays": 48,
+  "checked": "Saved target identity, predictions, native derivatives, curvature, phase bounds, audit conditions and independent aggregation fixtures",
+  "payload_sha256": "86db0e23909ebcf9f710fe1f621e56d02550eaaeab887930ee841e84936543f5"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "independent_pair_cases": 13,
+  "visible_quantities": [
+    "Position",
+    "Velocity",
+    "Acceleration",
+    "Jerk",
+    "Curvature"
+  ],
+  "curves_per_panel": 2,
+  "default_pair": "Strongest absolute mean within-trial Spearman correlation",
+  "independent_component_selection": true,
+  "selections_persist_between_tabs": true,
+  "mobile_overflow": false,
+  "browser_errors": [],
+  "source_sha256": {
+    "scripts/web_motion_explorer.js": "813a7b26a4edf1bdcb617c473bb1039bbb5fca4b7dcc37610f2fcd8de54d4f87",
+    "scripts/web_report.html": "566c032b84ebb272b146d57fb8a0a74fdb5e5c0baf275d05a1ff7ca00fea2616",
+    "experiments/04_stage_decoding/error_dynamics/verify_timeline_correlations.py": "9015a548ca1a648815ee0c01a25c47f7b128204048fe9417c5e78fe81890652e",
+    "experiments/04_stage_decoding/error_dynamics/verify_automatic_pairs.py": "58536c86dec061f9e996ad2110ba41711b61e71b9eccb8ead93f8f11b261b0a0"
+  },
+  "automatic_winners_checked": 10,
+  "independent_candidate_pairs_compared": 136
+}

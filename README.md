@@ -4,9 +4,9 @@ Research on decoding **wrist X/Y/Z position from 32-channel EEG** using [WAY-EEG
 
 ## Interactive experiment reports
 
-**[Browse all ten experiment families online](https://htmlpreview.github.io/?https://github.com/neurocontrol-lab/eeg-kinematics-decoding/blob/main/outputs/reports/index.html)** · [Open from a local checkout](outputs/reports/index.html)
+**[Browse interactive experiment reports](https://htmlpreview.github.io/?https://github.com/neurocontrol-lab/eeg-kinematics-decoding/blob/main/outputs/reports/index.html)** · [Open from a local checkout](outputs/reports/index.html)
 
-Use the charts and tables to filter by participant, model, or movement stage where available. Each report links to its detailed results and explains how to read the metrics.
+Use the charts and tables to filter by participant, model, or movement stage where available. Each report links to its detailed results and explains how to read the metrics. Stage-specialist comparisons have a dedicated [Stage-specific decoding](https://htmlpreview.github.io/?https://github.com/neurocontrol-lab/eeg-kinematics-decoding/blob/main/outputs/reports/stage-decoding/index.html); aligned trajectories, dynamics and error correlations are in the [Decoder error dynamics](https://htmlpreview.github.io/?https://github.com/neurocontrol-lab/eeg-kinematics-decoding/blob/main/outputs/reports/decoder-error-dynamics/index.html).
 
 The six-model references and initial stage analyses use **P1**. Timing, history-duration, and position-versus-velocity experiments train separate models for **P1–P12**. The main timing comparison repeats CNN + ELU training across three seeds. Frozen-model transfer and dataset audits also cover P2–P12. These within-participant studies do not establish performance on unseen participants.
 

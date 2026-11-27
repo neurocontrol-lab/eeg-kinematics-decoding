@@ -17,7 +17,8 @@ CAT = [
     ("continuous-decoding", "Continuous kinematics decoding", "Original and corrected P1 baselines."),
     ("model-comparison", "Model comparison", "Four wrist-position decoders evaluated across P1–P12 at a fixed 2 ms prediction lead."),
     ("participant-transfer", "Cross-participant decoding", "Frozen P1 fits evaluated across P2–P12."),
-    ("movement-stages", "Movement-stage errors", "Specialist and pooled decoders, plus retrospective error analysis."),
+    ("stage-decoding", "Stage-specific decoding", "Does stage specialization improve wrist prediction beyond pooled decoders and training means?"),
+    ("decoder-error-dynamics", "Movement dynamics and decoder error", "When does prediction error increase, and what movement accompanies it?"),
     ("condition-decoding", "Condition decoding", "Weight decoding across stages, repeats and switches."),
     ("inference-latency", "Inference benchmark", "Warmed CPU and GPU model-call latency."),
     ("timing-alignment", "Timing alignment", "Prediction leads and paired held-out results."),
@@ -48,9 +49,12 @@ HOMEPAGE_EVIDENCE = {
     "participant-transfer": ("outputs/frozen-p1-cross-participant-gpu-20260930T125956Z/RESULTS.md",
                              "documentation/methods/FROZEN_P1_TRANSFER.md",
                              "outputs/frozen-p1-cross-participant-gpu-20260930T125956Z/participant_metrics.csv"),
-    "movement-stages": ("outputs/c5-stage-speed-bins-20261126/RESULTS.md",
+    "stage-decoding": ("outputs/c5-stage-speed-bins-20261126/RESULTS.md",
                         "outputs/c5-stage-speed-bins-20261126/PROTOCOL.md",
                         "outputs/c5-stage-speed-bins-20261126/comparison_scores.csv"),
+    "decoder-error-dynamics": ("outputs/r6-aligned-dynamics-population-20261127/RESULTS.md",
+                               "documentation/methods/R6_ALIGNED_TRACES.md",
+                               "outputs/r6-aligned-dynamics-population-20261127/verification.json"),
     "condition-decoding": ("outputs/c10-stage-weight-full-stage-20261114/RESULTS.md",
                           "outputs/c10-stage-weight-full-stage-20261114/PROTOCOL.md",
                           "outputs/c10-stage-weight-full-stage-20261114/summary.json"),
@@ -176,6 +180,49 @@ def build_data(root):
               terms=(("Error norm", "The three-dimensional distance between the predicted and observed wrist position."),)),
     ]
 
+    aligned_run = "r6-aligned-dynamics-population-20261127"
+    if (outputs / aligned_run / "verification.json").is_file():
+        if data(aligned_run, "verification.json")["status"] != "passed":
+            raise ValueError("Aligned R6 report requires verification.")
+        traces = study("R_6 · Aligned movement, dynamics and error",
+            "Inspect individual trials or condition, series, participant and cohort averages, then compare dynamics with decoder errors across axes.",
+            [source(aligned_run), ("Protocol", "../documentation/methods/R6_ALIGNED_TRACES.md"),
+             source(aligned_run, "verification.json", "Verification")], [],
+            limits="Retrospective associations on familiar held-out series; no new decoder fitting. Observed dynamics and event labels do not establish neural mechanisms.",
+            terms=(("Decoder scope", "The timeline and heatmap decoders are participant-specific models trained across stages at a fixed 2 ms lead. "
+                    "CNN + ELU averages three saved seeds; EEGNet and CNN–BiLSTM each use one saved seed. The stage-specific decoding report contains the specialist comparisons."),
+                   ("Averages", "Single trials use real seconds. Average profiles divide each event stage into 12 relative-time bins. "
+                    "Trials contribute equally within series, series within participants, and participants within the cohort. Empty bins remain missing."),
+                   ("Errors and CNN seeds", "Signed error is predicted minus observed position. Absolute errors and Euclidean norms are computed separately for each CNN seed before averaging. "
+                    "Mean error is not the distance between the displayed mean trajectories."),
+                   ("Condition and history", "Repeat/switch compares a trial’s weight with the preceding trial in the same series. "
+                    "These series vary weight and keep sandpaper fixed, so surface-switch trials are unavailable."),
+                   ("3D curvature", "How sharply the reduced-coordinate path bends: ||velocity × acceleration|| / speed³, the inverse local turning radius. "
+                    "It is hidden at speed ≤ 0.02 reduced units/s. It is not a physical curvature in inverse metres.")))
+        traces["traceExplorer"] = data(aligned_run, "report_data.json")
+        trace_data = traces["traceExplorer"]
+        trace_data["decoders"] = [dict(label="Ridge",offsets=[6],seeds=1),dict(label="CNN + ELU",offsets=[9,12,15],seeds=3)]
+        added_path = outputs / aligned_run / "additional_predictions.json"
+        if added_path.is_file():
+            verification = data(aligned_run, "additional_decoder_verification.json")
+            if verification["status"] != "passed":
+                raise ValueError("Additional R6 decoders require verification.")
+            import hashlib
+            if hashlib.sha256(added_path.read_bytes()).hexdigest() != verification["payload_sha256"]:
+                raise ValueError("Additional R6 prediction payload hash differs.")
+            added = data(aligned_run, "additional_predictions.json")
+            trace_data["decoders"].extend(added["decoders"])
+            trace_data["fields"].extend([f"{model}_{axis}" for model in ("eegnet", "cnn_bilstm") for axis in "xyz"])
+            traces["sources"].append(("Additional decoder verification", GITHUB + "outputs/" + aligned_run + "/additional_decoder_verification.json"))
+            for trial in trace_data["trials"]:
+                key = f"{trial['participant']}/{trial['series']}/{trial['trial']}"
+                extra = added["trials"][key]
+                if len(extra) != len(trial["rows"]):
+                    raise ValueError(f"Mismatched additional R6 targets: {key}")
+                for row, prediction in zip(trial["rows"],extra):
+                    row.extend(prediction)
+        stages.insert(0, traces)
+
     c5 = "c5-stage-specific-ridge-20261114"
     ridge_reference = c5 if (outputs / c5 / "population_summary.json").is_file() else None
     c5_models = "c5-stage-specific-models-20261114"
@@ -183,7 +230,8 @@ def build_data(root):
         stages[0:0] = stage_model_reports(c5_models, ridge_reference, data, rows, view, study, source)
     motion = "c5-stage-speed-bins-20261126"
     if (outputs / motion / "independent_verification.json").is_file():
-        stages.insert(1, stage_motion_report(motion, data, rows, view, study, source))
+        at = next((i + 1 for i, item in enumerate(stages) if item["title"] == "C_5 · Stage-specific decoders"), 1)
+        stages.insert(at, stage_motion_report(motion, data, rows, view, study, source))
     elif ridge_reference:
         caption, path = source(c5, caption="C_5 ridge results")
         stages[0]["sources"].insert(0, (caption, GITHUB + "outputs/" + path))
@@ -280,7 +328,62 @@ def build_data(root):
     for studies, terms in zip(categories, explanations):
         if terms:
             next(s for s in studies if not s["terms"])["terms"] = terms
+    c5_studies = [item for item in stages if item["title"].startswith("C_5")]
+    r6_studies = [item for item in stages if not item["title"].startswith("C_5")]
+    categories[4:5] = [c5_studies, r6_studies]
     return categories
+
+
+def split_report_tabs(studies, slug):
+    """Reorganize existing views; retain every score row and the shared trace payload."""
+    def grouped(title, summary, selections):
+        sources, terms, views, figures, limits = [], [], [], [], []
+        for study, picked in selections:
+            for item in study["sources"]:
+                if item not in sources:
+                    sources.append(item)
+            for item in study["terms"]:
+                if item not in terms:
+                    terms.append(item)
+            for item in study["figures"]:
+                if item not in figures:
+                    figures.append(item)
+            if study["limits"] and study["limits"] not in limits:
+                limits.append(study["limits"])
+            views.extend(picked)
+        return dict(title=title,summary=summary,sources=sources,terms=terms,views=views,figures=figures,limits=" ".join(limits))
+    if slug == "stage-decoding":
+        by_title = {study["title"]: study for study in studies}
+        specialist = by_title["C_5 · Stage-specific decoders"]
+        pooled = by_title["C_5 · Full pooled decoders"]
+        matched = by_title["C_5 · Sample-matched pooled controls"]
+        speed = by_title["C_5 · Stage and speed-bin comparisons"]
+        def named(study, wanted, prefix=""):
+            return [dict(view, title=prefix+view["title"]) for view in study["views"] if view["title"] in wanted]
+        tabs = [
+            grouped("Stage comparisons", "Compare specialist, pooled and training-mean predictions on the same targets.", [
+                (specialist,named(specialist,["Held-out MSE comparison","Balanced paired effects"])),
+                (specialist,named(specialist,["Balanced model scores","Scores by evaluation stage"],"Specialists · ")),
+                (pooled,named(pooled,["Balanced model scores","Scores by evaluation stage"],"Full pooled · "))]),
+            grouped("Speed bins", speed["summary"], [(speed,speed["views"])]),
+            grouped("Cross-stage transfer", "Test each specialist on its own stage and on other stages.", [
+                (specialist,named(specialist,["Train stage × evaluation stage"]))]),
+            grouped("Sample-matched controls", matched["summary"], [
+                (matched,matched["views"]), (specialist,named(specialist,["Ridge same-stage paired effects"]))]),
+        ]
+        assert sum(len(t["views"]) for t in tabs) == sum(len(s["views"]) for s in studies)
+        return tabs, None
+    if slug == "decoder-error-dynamics":
+        traces = next(study for study in studies if "traceExplorer" in study)
+        errors = next(study for study in studies if study["title"] == "Population error explanation")
+        base = {key:value for key,value in traces.items() if key != "traceExplorer"}
+        tabs = [
+            dict(base,title="Aligned timelines",summary="Inspect original trial traces or condition, series, participant and cohort averages.",explorerMode="Aligned time series"),
+            dict(base,title="Correlation heatmaps",summary="Explore a 3×3 grid of observed-magnitude versus error-magnitude bins, with nine XYZ correlations inside each block.",explorerMode="Correlation heatmap"),
+            dict(errors,title="Error models",summary=errors["summary"] + " These saved explanatory fits cover Ridge and CNN + ELU; all four decoders are available in timelines and heatmaps."),
+        ]
+        return tabs, traces["traceExplorer"]
+    return studies, None
 
 
 MODEL_METRICS = ("r2", "mse", "mae")
@@ -800,6 +903,7 @@ def main():
     output = args.output or args.source / "outputs" / "reports"
     output.mkdir(parents=True,exist_ok=True)
     template = Path(__file__).with_name("web_report.html").read_text(encoding="utf-8")
+    template = template.replace("<!--EXPLORER_SCRIPT-->", Path(__file__).with_name("web_motion_explorer.js").read_text(encoding="utf-8"))
     categories = []
     for slug, title, summary in CAT:
         links = []
@@ -815,10 +919,31 @@ def main():
         rendered = template.replace("<!--TITLE-->",html.escape(text)).replace("<!--DATA-->",encoded)
         path.write_text(rendered,encoding="utf-8")
     reports = build_data(args.source)
+    assert len(categories) == len(reports)
     for cat, studies in zip(categories,reports):
-        emit(output / cat["slug"] / "index.html",cat["title"],dict(categories=categories,category=cat,studies=studies,resources=RESOURCES))
-    emit(output / "index.html","EEG-to-Kinematics · Interactive results",dict(categories=categories,resources=RESOURCES))
-    print(f"Generated {len(categories)} family reports and one index in {output}")
+        payload = dict(categories=categories,category=cat,studies=studies,resources=RESOURCES)
+        if cat["slug"] in ("stage-decoding", "decoder-error-dynamics"):
+            payload["studies"], traces = split_report_tabs(studies, cat["slug"])
+            payload["tabbed"] = True
+            payload["parent"] = dict(slug="movement-stages",title="Movement analysis")
+            if traces is not None:
+                payload["traceData"] = traces
+            sibling = "decoder-error-dynamics" if cat["slug"] == "stage-decoding" else "stage-decoding"
+            payload["related"] = [item for item in categories if item["slug"] == sibling]
+        emit(output / cat["slug"] / "index.html",cat["title"],payload)
+    legacy = dict(slug="movement-stages",title="Movement decoding and error analysis",
+                  summary="Compare stage-specific decoders or explore movement dynamics and prediction errors.",links=[],grouped=True)
+    emit(output / "movement-stages" / "index.html", legacy["title"],
+         dict(categories=categories,category=legacy,resources=RESOURCES,
+              landing=[item for item in categories if item["slug"] in ("stage-decoding","decoder-error-dynamics")]))
+    home_categories = []
+    for category in categories:
+        if category["slug"] == "stage-decoding":
+            home_categories.append(legacy)
+        elif category["slug"] != "decoder-error-dynamics":
+            home_categories.append(category)
+    emit(output / "index.html","EEG-to-Kinematics · Interactive results",dict(categories=home_categories,resources=RESOURCES))
+    print(f"Generated {len(categories)} reports, a legacy navigation page and one index in {output}")
 
 
 if __name__ == "__main__":

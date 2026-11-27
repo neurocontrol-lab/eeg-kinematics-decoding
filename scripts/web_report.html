@@ -35,6 +35,10 @@ details{margin-top:15px}summary{cursor:pointer;font-weight:600}figure{margin:12p
 article .table-note{margin:12px 0 8px;padding:9px 12px;border-left:3px solid #9bbdc3;background:#f1f6f7;font-size:14px}
 .sources{display:flex;gap:9px 20px;flex-wrap:wrap;margin-top:15px}
 @media(max-width:600px){.wrap{width:calc(100% - 24px)}article,.card{padding:15px}header{padding:23px 0 30px}}
+.motion-panel svg{width:100%;min-width:620px;height:auto;display:block}.motion-panel{overflow:auto;margin:18px 0}.motion-panel h3{margin-bottom:6px}.motion-heatmap{overflow:auto}.motion-heatmap table{max-width:900px}.motion-heatmap td{text-align:center;font-size:18px;font-weight:600;min-width:145px}.motion-heatmap small{display:block;font-size:10px;font-weight:400}.motion-heatmap th{font-size:13px}.motion-block th,.motion-block td{border-top:3px solid #6c8290}.motion-scale{display:flex;gap:10px;align-items:center;max-width:470px;margin:12px 0;font-size:13px}.motion-scale i{height:14px;flex:1;background:linear-gradient(90deg,#28699b,#f8f8f8)}.motion-scale .positive{background:linear-gradient(90deg,#f8f8f8,#b74030)}
+[hidden]{display:none!important}.report-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}.report-tabs button{padding:10px 15px}.report-tabs [aria-selected=true]{background:#126c74;color:white;border-color:#126c74}.definitions[open] summary{margin-bottom:10px}.motion-heatmap.nested td{min-width:53px;height:46px;padding:0}.motion-heatmap.nested th{white-space:normal;text-align:center}.motion-heatmap.nested th[scope=row]{min-width:40px}.motion-heatmap.nested .bin-start{border-left:3px solid #6c8290}.motion-heatmap.nested .unsupported{background:repeating-linear-gradient(135deg,#e3e9ed,#e3e9ed 5px,#f5f7f9 5px,#f5f7f9 10px)}
+.motion-components{display:flex;gap:8px 15px;align-items:center;flex-wrap:wrap;margin:5px 0 9px;font-size:13px}.motion-components label{display:inline-flex;align-items:center;gap:5px;font-weight:400}.motion-components input{margin:0;accent-color:#126c74}
+.motion-correlation{margin:6px 0 9px;padding:7px 10px;background:#eef5f6;border-left:3px solid #91b6bc;font-size:13px}.motion-correlation span{color:var(--muted)}
 </style>
 </head>
 <body>
@@ -196,11 +200,10 @@ function chart(parent, view, rows) {
   if(view.reference!==null)element("p","Dashed line at "+format(Number(view.reference.toFixed(2))),parent,{class:"chart-note"});
   if(points.length!==withValues.length) element("p","Previous-weight and schedule controls are in the table. Select either model to plot it.",parent,{class:"chart-note"});
 }
-function explore(parent, views) {
+function explore(parent, views, selections=new Map()) {
   const bar=element("div",null,parent,{class:"controls"});
   const select=selector(bar,"Result view",views.map(v=>v.title),false);
   const panel=element("section",null,parent);
-  const selections=new Map();
   function show(){
     panel.replaceChildren();
     const view=views[Number(select.value)];
@@ -300,55 +303,71 @@ function explore(parent, views) {
   }
   select.addEventListener("change",show);
   show();
+  return {refresh:show};
 }
+<!--EXPLORER_SCRIPT-->
 if(data.category) link("All experiment reports",reportLink(""),nav);
-for(const [title,description,href] of data.resources){
-  link(title,href,nav).title=description;
+if(data.parent)link(data.parent.title,reportLink(data.parent.slug),nav);
+for(const sibling of data.related||[])link(sibling.title,reportLink(sibling.slug),nav);
+for(const [title,description,href] of data.resources)link(title,href,nav).title=description;
+function renderStudy(study,container,selections=new Map()){
+  element("h2",study.title,container);
+  element("p",study.summary,container);
+  if(study.terms.length){
+    const definitions=element(data.tabbed?"details":"section",null,container,{class:"definitions"});
+    element(data.tabbed?"summary":"h3","How to read these results",definitions);
+    const list=element("dl",null,definitions);
+    for(const [term,definition] of study.terms){element("dt",term,list);element("dd",definition,list);}
+  }
+  const controller=study.explorerMode?renderMotionExplorer(container,data.traceData,{mode:study.explorerMode,selections}):explore(container,study.views,selections);
+  const sources=data.tabbed?element("details",null,container):container;
+  if(data.tabbed)element("summary","Methods, sources and limits",sources);
+  if(study.figures.length){
+    const details=element("details",null,sources);element("summary","Saved figures",details);
+    for(const [caption,src] of study.figures){const figure=element("figure",null,details);element("img",null,figure,{alt:caption,src,loading:"lazy"});element("figcaption",caption,figure);}
+  }
+  if(study.limits)element("p",study.limits,sources,{class:"chart-note"});
+  const links=element("div",null,sources,{class:"sources"});for(const [name,href] of study.sources)link(name,href,links);
+  return controller;
 }
-if(!data.category){
+if(data.landing){
+  document.querySelector("#heading").textContent=data.category.title;
+  document.querySelector("#intro").textContent=data.category.summary;
+  const grid=element("div",null,main,{class:"grid"});
+  for(const cat of data.landing){const card=element("a",null,grid,{class:"card",href:reportLink(cat.slug)});element("h2",cat.title,card);element("p",cat.summary,card);}
+}else if(!data.category){
   document.querySelector("#heading").textContent="EEG-to-Kinematics results";
-  document.querySelector("#intro").textContent="Browse saved results for the ten experiment families. Filter participant, model and stage results, and open the detailed reports from each page.";
+  document.querySelector("#intro").textContent="Browse saved experiment reports. Filter participant, model and stage results, and open the detailed findings from each page.";
   const reports=element("section",null,main,{class:"homepage-section","aria-labelledby":"families-heading"});
   element("h2","Experiment reports",reports,{id:"families-heading"});
-  element("p","Each family can contain several analyses. The shortcuts below open selected findings, their protocol where available, and aggregate results; open a report for all analyses.",reports,{class:"chart-note"});
+  element("p","The shortcuts below open selected findings, their protocol where available, and aggregate results; open a report for all analyses.",reports,{class:"chart-note"});
   const grid=element("div",null,reports,{class:"grid"});
   for(const cat of data.categories){
-    const card=element("div",null,grid,{class:"card"});
-    link(cat.title,reportLink(cat.slug),element("h3",null,card));
+    const card=element(cat.grouped?"a":"div",null,grid,{class:"card",...(cat.grouped?{href:reportLink(cat.slug)}:{})});
+    if(cat.grouped)element("h3",cat.title,card);else link(cat.title,reportLink(cat.slug),element("h3",null,card));
     element("p",cat.summary,card);
-    const sources=element("div",null,card,{class:"sources"});
-    for(const [title,href] of cat.links)link(title,href,sources);
+    if(cat.links.length){const sources=element("div",null,card,{class:"sources"});for(const [title,href] of cat.links)link(title,href,sources);}
   }
 }else{
   document.querySelector("#heading").textContent=data.category.title;
   document.querySelector("#intro").textContent=data.category.summary;
-  for(const study of data.studies){
-    const area=element("article",null,main);
-    element("h2",study.title,area);
-    element("p",study.summary,area);
-    if(study.terms.length){
-      const definitions=element("section",null,area,{class:"definitions"});
-      element("h3","How to read these results",definitions);
-      const list=element("dl",null,definitions);
-      for(const [term,definition] of study.terms){
-        element("dt",term,list);
-        element("dd",definition,list);
-      }
+  if(data.tabbed){
+    const tabs=element("div",null,main,{class:"report-tabs",role:"tablist","aria-label":"Report views"});
+    const selections=new Map(),panels=[],buttons=[],controllers=[];
+    for(const [i,study] of data.studies.entries()){
+      const button=element("button",study.title,tabs,{id:"report-tab-"+i,role:"tab","aria-controls":"report-panel-"+i,"aria-selected":"false",tabindex:"-1",type:"button"});
+      const panel=element("article",null,main,{id:"report-panel-"+i,role:"tabpanel","aria-labelledby":"report-tab-"+i,hidden:""});
+      buttons.push(button);panels.push(panel);
+      button.addEventListener("click",()=>activate(i));
+      button.addEventListener("keydown",event=>{let next;if(event.key==="ArrowRight")next=(i+1)%buttons.length;else if(event.key==="ArrowLeft")next=(i+buttons.length-1)%buttons.length;else if(event.key==="Home")next=0;else if(event.key==="End")next=buttons.length-1;else return;event.preventDefault();activate(next);buttons[next].focus();});
     }
-    explore(area,study.views);
-    if(study.figures.length){
-      const details=element("details",null,area);
-      element("summary","Saved figures",details);
-      for(const [caption,src] of study.figures){
-        const figure=element("figure",null,details);
-        element("img",null,figure,{alt:caption,src,loading:"lazy"});
-        element("figcaption",caption,figure);
-      }
+    function activate(index){
+      panels.forEach((panel,i)=>{panel.hidden=i!==index;buttons[i].setAttribute("aria-selected",String(i===index));buttons[i].tabIndex=i===index?0:-1;});
+      if(!controllers[index])controllers[index]=renderStudy(data.studies[index],panels[index],selections);
+      else controllers[index].refresh();
     }
-    if(study.limits)element("p",study.limits,area,{class:"chart-note"});
-    const links=element("div",null,area,{class:"sources"});
-    for(const [name,href] of study.sources) link(name,href,links);
-  }
+    activate(0);
+  }else for(const study of data.studies)renderStudy(study,element("article",null,main));
 }
 </script>
 </body>
